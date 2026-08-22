@@ -1,0 +1,982 @@
+[
+  {
+    "chunk_id": "P001_patient_profile_demographic_and_clinical_profile_001",
+    "patient_id": "P001",
+    "patient_name": "Ahmed Hassan El-Sayed",
+    "source_file": "patient_profile.json",
+    "source_type": "patient_profile",
+    "section": "DEMOGRAPHIC_AND_CLINICAL_PROFILE",
+    "text": "[Patient: P001 - Ahmed Hassan El-Sayed | File: patient_profile.json | Section: DEMOGRAPHIC_AND_CLINICAL_PROFILE]\nPATIENT PROFILE: Ahmed Hassan El-Sayed (P001)\nAge: 73 | Sex: Male | DOB: 1953-04-12\nMRN: SYN-MRN-0001 | City: Cairo | Address: 47 Sharia Al-Galaa, Dokki, Giza 12311\nPhone: +20-2-555-0147\nEmergency Contact: Fatma El-Sayed (Wife) - +20-2-555-0148\nBaseline Condition: Alzheimer's Disease (Stage: Moderate, Diagnosed: 2020)\nCurrent Acute Condition: ischemic_stroke (Onset: 2026-08-19T14:30:00)",
+    "char_count": 502
+  },
+  {
+    "chunk_id": "P001_medical_history_demographics_header_001",
+    "patient_id": "P001",
+    "patient_name": "Ahmed Hassan El-Sayed",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "DEMOGRAPHICS_HEADER",
+    "text": "[Patient: P001 - Ahmed Hassan El-Sayed | File: medical_history.txt | Section: DEMOGRAPHICS_HEADER]\nSYNTHETIC MEDICAL RECORD \u2014 FOR DEMONSTRATION PURPOSES ONLY\n============================================================\nPATIENT: Ahmed Hassan El-Sayed\nMRN: SYN-MRN-0001\nDOB: 1953-04-12\nAGE: 73 years\nSEX: Male\nADDRESS: 47 Sharia Al-Galaa, Dokki, Giza 12311\nPHONE: +20-2-555-0147\nEMERGENCY CONTACT: Fatma El-Sayed (Wife) \u2014 +20-2-555-0148",
+    "char_count": 434
+  },
+  {
+    "chunk_id": "P001_medical_history_chief_complaint_002",
+    "patient_id": "P001",
+    "patient_name": "Ahmed Hassan El-Sayed",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "CHIEF COMPLAINT",
+    "text": "[Patient: P001 - Ahmed Hassan El-Sayed | File: medical_history.txt | Section: CHIEF COMPLAINT]\nCHIEF COMPLAINT:\nSudden right-sided weakness and difficulty speaking, onset approximately 6 hours prior to presentation.",
+    "char_count": 215
+  },
+  {
+    "chunk_id": "P001_medical_history_history_of_present_illness_003",
+    "patient_id": "P001",
+    "patient_name": "Ahmed Hassan El-Sayed",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "HISTORY OF PRESENT ILLNESS",
+    "text": "[Patient: P001 - Ahmed Hassan El-Sayed | File: medical_history.txt | Section: HISTORY OF PRESENT ILLNESS]\nHISTORY OF PRESENT ILLNESS:\nMr. El-Sayed is a 73-year-old male with a known history of Alzheimer's disease (diagnosed 2020, currently moderate stage) who was brought to the emergency department by his wife after she noticed sudden onset of right arm weakness and slurred speech at approximately 14:30 on 2026-08-19. The patient was sitting in his chair watching television when his wife observed his right arm drop and his speech become garbled. He was unable to stand independently. No loss of consciousness was reported. No seizure activity observed. No recent head trauma. He had been in his usual state of cognitive function prior to the event.",
+    "char_count": 754
+  },
+  {
+    "chunk_id": "P001_medical_history_past_medical_history_004",
+    "patient_id": "P001",
+    "patient_name": "Ahmed Hassan El-Sayed",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "PAST MEDICAL HISTORY",
+    "text": "[Patient: P001 - Ahmed Hassan El-Sayed | File: medical_history.txt | Section: PAST MEDICAL HISTORY]\nPAST MEDICAL HISTORY:\n1. Alzheimer's Disease \u2014 diagnosed 2020, moderate stage, progressive cognitive decline over 6 years\n2. Hypertension \u2014 diagnosed 2008, on medication\n3. Type 2 Diabetes Mellitus \u2014 diagnosed 2012, on oral hypoglycemics\n4. Hyperlipidemia \u2014 on statin therapy since 2015\n5. Atrial fibrillation \u2014 diagnosed 2021, on anticoagulation\n6. Benign prostatic hyperplasia \u2014 managed medically",
+    "char_count": 498
+  },
+  {
+    "chunk_id": "P001_medical_history_medications_005",
+    "patient_id": "P001",
+    "patient_name": "Ahmed Hassan El-Sayed",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "MEDICATIONS",
+    "text": "[Patient: P001 - Ahmed Hassan El-Sayed | File: medical_history.txt | Section: MEDICATIONS]\nMEDICATIONS:\n1. Donepezil 10 mg PO daily (Alzheimer's)\n2. Memantine 20 mg PO daily (Alzheimer's)\n3. Amlodipine 10 mg PO daily (Hypertension)\n4. Metformin 1000 mg PO twice daily (Diabetes)\n5. Atorvastatin 40 mg PO at bedtime (Hyperlipidemia)\n6. Rivaroxaban 20 mg PO daily (Atrial fibrillation)\n7. Tamsulosin 0.4 mg PO daily (BPH)",
+    "char_count": 419
+  },
+  {
+    "chunk_id": "P001_medical_history_allergies_006",
+    "patient_id": "P001",
+    "patient_name": "Ahmed Hassan El-Sayed",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "ALLERGIES",
+    "text": "[Patient: P001 - Ahmed Hassan El-Sayed | File: medical_history.txt | Section: ALLERGIES]\nALLERGIES:\nPenicillin \u2014 reported rash (childhood)",
+    "char_count": 138
+  },
+  {
+    "chunk_id": "P001_medical_history_family_history_007",
+    "patient_id": "P001",
+    "patient_name": "Ahmed Hassan El-Sayed",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "FAMILY HISTORY",
+    "text": "[Patient: P001 - Ahmed Hassan El-Sayed | File: medical_history.txt | Section: FAMILY HISTORY]\nFAMILY HISTORY:\nFather \u2014 deceased age 81, Alzheimer's disease\nMother \u2014 deceased age 78, myocardial infarction\nBrother \u2014 alive, age 70, hypertension\nSister \u2014 alive, age 68, type 2 diabetes",
+    "char_count": 281
+  },
+  {
+    "chunk_id": "P001_medical_history_social_history_008",
+    "patient_id": "P001",
+    "patient_name": "Ahmed Hassan El-Sayed",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "SOCIAL HISTORY",
+    "text": "[Patient: P001 - Ahmed Hassan El-Sayed | File: medical_history.txt | Section: SOCIAL HISTORY]\nSOCIAL HISTORY:\nFormer civil engineer, retired 2018. Lives with wife. Two adult children. Former smoker (quit 2010, 30 pack-year history). Occasional alcohol use, stopped 2015. Wife is primary caregiver.",
+    "char_count": 297
+  },
+  {
+    "chunk_id": "P001_medical_history_functional_status_009",
+    "patient_id": "P001",
+    "patient_name": "Ahmed Hassan El-Sayed",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "FUNCTIONAL STATUS",
+    "text": "[Patient: P001 - Ahmed Hassan El-Sayed | File: medical_history.txt | Section: FUNCTIONAL STATUS]\nFUNCTIONAL STATUS:\nPrior to acute event: Required assistance with complex ADLs (finances, medication management). Independent with basic ADLs (dressing, bathing, feeding) with supervision. MMSE score 18/30 at last assessment (2026-03-15). Clock drawing test abnormal.",
+    "char_count": 364
+  },
+  {
+    "chunk_id": "P001_medical_history_previous_neurological_events_010",
+    "patient_id": "P001",
+    "patient_name": "Ahmed Hassan El-Sayed",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "PREVIOUS NEUROLOGICAL EVENTS",
+    "text": "[Patient: P001 - Ahmed Hassan El-Sayed | File: medical_history.txt | Section: PREVIOUS NEUROLOGICAL EVENTS]\nPREVIOUS NEUROLOGICAL EVENTS:\nNo prior stroke or TIA.\nNo prior seizures.",
+    "char_count": 180
+  },
+  {
+    "chunk_id": "P001_medical_history_previous_imaging_011",
+    "patient_id": "P001",
+    "patient_name": "Ahmed Hassan El-Sayed",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "PREVIOUS IMAGING",
+    "text": "[Patient: P001 - Ahmed Hassan El-Sayed | File: medical_history.txt | Section: PREVIOUS IMAGING]\nPREVIOUS IMAGING:\n- Brain MRI (T1) 2024-06-20: Moderate bilateral hippocampal atrophy, ventriculomegaly. Consistent with moderate-stage Alzheimer's.\n- Brain MRI (T1) 2026-02-10: Progressive atrophy compared to prior study. Increased ventricular size.",
+    "char_count": 346
+  },
+  {
+    "chunk_id": "P001_clinical_timeline_chronological_history_001",
+    "patient_id": "P001",
+    "patient_name": "Ahmed Hassan El-Sayed",
+    "source_file": "clinical_timeline.txt",
+    "source_type": "clinical_timeline",
+    "section": "CHRONOLOGICAL_HISTORY",
+    "text": "[Patient: P001 - Ahmed Hassan El-Sayed | File: clinical_timeline.txt | Section: CHRONOLOGICAL_HISTORY]\n2008-03-15  Diagnosed with essential hypertension. Started amlodipine 5 mg.\n2012-07-22  Diagnosed with Type 2 Diabetes Mellitus. Started metformin 500 mg BID.\n2015-01-10  Hyperlipidemia diagnosed. Started atorvastatin 20 mg.\n2018-06-01  Retired from engineering firm.\n2020-02-14  Initial cognitive symptoms noted by wife (repeated questions, misplacing items).\n2020-05-20  Neuropsychological testing. MMSE 22/30. Diagnosed Alzheimer's disease, mild stage.\n2020-06-01  Started donepezil 5 mg daily.\n2020-09-01  Donepezil increased to 10 mg daily.\n2021-04-15  Atrial fibrillation detected on routine ECG. Started rivaroxaban 20 mg.\n2021-11-10  Memantine 10 mg added due to progressive symptoms.\n2022-03-01  Memantine titrated to 20 mg daily.\n2022-06-20  Amlodipine increased to 10 mg. Metformin increased to 1000 mg BID.\n2023-01-15  Atorvastatin increased to 40 mg.\n2024-06-20  Brain MRI (T1): Moderate bilateral hippocampal atrophy. MMSE 20/30.\n2025-04-10  MMSE 19/30. Wife reports increased difficulty with household tasks.\n2026-02-10  Brain MRI (T1): Progressive atrophy. Ventricular enlargement.\n2026-03-15  MMSE 18/30. Requires assistance with medication management.",
+    "char_count": 1272
+  },
+  {
+    "chunk_id": "P001_clinical_timeline_acute_presentation_timeline_002",
+    "patient_id": "P001",
+    "patient_name": "Ahmed Hassan El-Sayed",
+    "source_file": "clinical_timeline.txt",
+    "source_type": "clinical_timeline",
+    "section": "ACUTE_PRESENTATION_TIMELINE",
+    "text": "[Patient: P001 - Ahmed Hassan El-Sayed | File: clinical_timeline.txt | Section: ACUTE_PRESENTATION_TIMELINE]\n2026-08-19  14:30 \u2014 Acute onset right-sided weakness and speech difficulty. Brought to ED.\n2026-08-19  15:15 \u2014 ED arrival. NIH Stroke Scale 14. CT angiography ordered.\n2026-08-19  16:00 \u2014 Brain MRI (ADC + TRACE) performed for stroke evaluation.\n2026-08-19  16:30 \u2014 Brain MRI (T1) performed for Alzheimer's reassessment.",
+    "char_count": 428
+  },
+  {
+    "chunk_id": "P001_medication_history_current_medications_001",
+    "patient_id": "P001",
+    "patient_name": "Ahmed Hassan El-Sayed",
+    "source_file": "medication_history.txt",
+    "source_type": "medication_history",
+    "section": "CURRENT_MEDICATIONS",
+    "text": "[Patient: P001 - Ahmed Hassan El-Sayed | File: medication_history.txt | Section: CURRENT_MEDICATIONS]\nCurrent Medications:\n1. Donepezil 10 mg PO daily \u2014 since 2020-09-01\n2. Memantine 20 mg PO daily \u2014 since 2022-03-01\n3. Amlodipine 10 mg PO daily \u2014 since 2022-06-20\n4. Metformin 1000 mg PO BID \u2014 since 2022-06-20\n5. Atorvastatin 40 mg PO QHS \u2014 since 2023-01-15\n6. Rivaroxaban 20 mg PO daily \u2014 since 2021-04-15\n7. Tamsulosin 0.4 mg PO daily \u2014 since 2023-08-01",
+    "char_count": 457
+  },
+  {
+    "chunk_id": "P001_medication_history_previous_medications_history_002",
+    "patient_id": "P001",
+    "patient_name": "Ahmed Hassan El-Sayed",
+    "source_file": "medication_history.txt",
+    "source_type": "medication_history",
+    "section": "PREVIOUS_MEDICATIONS_HISTORY",
+    "text": "[Patient: P001 - Ahmed Hassan El-Sayed | File: medication_history.txt | Section: PREVIOUS_MEDICATIONS_HISTORY]\nPrevious Medications (Discontinued/Uptitrated):\n- Donepezil 5 mg PO daily \u2014 2020-06 to 2020-09 (uptitrated)\n- Memantine 10 mg PO daily \u2014 2021-11 to 2022-03 (uptitrated)\n- Amlodipine 5 mg PO daily \u2014 2008-03 to 2022-06 (dose increased)\n- Metformin 500 mg PO BID \u2014 2012-07 to 2022-06 (dose increased)\n- Atorvastatin 20 mg PO QHS \u2014 2015-01 to 2023-01 (dose increased)",
+    "char_count": 474
+  },
+  {
+    "chunk_id": "P001_alzheimer_assessment_cognitive_and_functional_scores_001",
+    "patient_id": "P001",
+    "patient_name": "Ahmed Hassan El-Sayed",
+    "source_file": "previous_alzheimer_assessment.txt",
+    "source_type": "alzheimer_assessment",
+    "section": "COGNITIVE_AND_FUNCTIONAL_SCORES",
+    "text": "[Patient: P001 - Ahmed Hassan El-Sayed | File: previous_alzheimer_assessment.txt | Section: COGNITIVE_AND_FUNCTIONAL_SCORES]\nAssessment Date: 2026-03-15\n\nMMSE Score: 18/30\n  Orientation: 6/10\n  Registration: 3/3\n  Attention/Calculation: 2/5\n  Recall: 0/3\n  Language: 5/8\n  Visuospatial: 2/1 (attempted clock drawing \u2014 disorganized)\n\nClock Drawing Test: Abnormal. Numbers placed incorrectly, hands absent.\n\nFunctional Assessment (Katz ADL): 4/6 \u2014 requires assistance with bathing and dressing selection.",
+    "char_count": 502
+  },
+  {
+    "chunk_id": "P001_alzheimer_assessment_clinical_impression_and_caregiver_report_002",
+    "patient_id": "P001",
+    "patient_name": "Ahmed Hassan El-Sayed",
+    "source_file": "previous_alzheimer_assessment.txt",
+    "source_type": "alzheimer_assessment",
+    "section": "CLINICAL_IMPRESSION_AND_CAREGIVER_REPORT",
+    "text": "[Patient: P001 - Ahmed Hassan El-Sayed | File: previous_alzheimer_assessment.txt | Section: CLINICAL_IMPRESSION_AND_CAREGIVER_REPORT]\nSYNTHETIC PREVIOUS ALZHEIMER ASSESSMENT \u2014 P001\n============================================================\n\nExaminer: Dr. Hanan Mostafa (Neurology)\n\nCaregiver Report:\nWife reports progressive difficulty over the past year. Patient frequently forgets recent conversations, gets confused about the day of the week, and requires prompting to take medications. He can still feed himself and walk independently but needs supervision when outside the home. Occasional episodes of evening agitation (sundowning).\n\nImpression:\nModerate-stage Alzheimer's disease with progressive cognitive and functional decline. Continue current cholinesterase inhibitor and NMDA antagonist therapy. Follow-up brain MRI and reassessment in 6 months.\n\nPrevious Assessment (2024-06-20): MMSE 20/30\nPrevious Assessment (2025-04-10): MMSE 19/30",
+    "char_count": 951
+  },
+  {
+    "chunk_id": "P001_stroke_history_neurological_and_stroke_profile_001",
+    "patient_id": "P001",
+    "patient_name": "Ahmed Hassan El-Sayed",
+    "source_file": "previous_stroke_history.txt",
+    "source_type": "stroke_history",
+    "section": "NEUROLOGICAL_AND_STROKE_PROFILE",
+    "text": "[Patient: P001 - Ahmed Hassan El-Sayed | File: previous_stroke_history.txt | Section: NEUROLOGICAL_AND_STROKE_PROFILE]\nSYNTHETIC PREVIOUS STROKE/TIA HISTORY \u2014 P001\n============================================================\nNo prior history of stroke or transient ischemic attack (TIA).\nNo prior carotid artery disease documented.\nKnown atrial fibrillation since 2021 \u2014 on anticoagulation with rivaroxaban.\nRisk factors: hypertension, diabetes, atrial fibrillation, hyperlipidemia, former smoker.\nThis is the patient's FIRST cerebrovascular event.",
+    "char_count": 548
+  },
+  {
+    "chunk_id": "P002_patient_profile_demographic_and_clinical_profile_001",
+    "patient_id": "P002",
+    "patient_name": "Maryam Abdel-Rahman Khalil",
+    "source_file": "patient_profile.json",
+    "source_type": "patient_profile",
+    "section": "DEMOGRAPHIC_AND_CLINICAL_PROFILE",
+    "text": "[Patient: P002 - Maryam Abdel-Rahman Khalil | File: patient_profile.json | Section: DEMOGRAPHIC_AND_CLINICAL_PROFILE]\nPATIENT PROFILE: Maryam Abdel-Rahman Khalil (P002)\nAge: 77 | Sex: Female | DOB: 1948-09-23\nMRN: SYN-MRN-0002 | City: Alexandria | Address: 15 Corniche Road, Raml Station, Alexandria 21500\nPhone: +20-3-555-0223\nEmergency Contact: Omar Khalil (Son) - +20-3-555-0224\nBaseline Condition: Alzheimer's Disease (Stage: Moderate-Severe, Diagnosed: 2018)\nCurrent Acute Condition: intracranial_hemorrhage (Onset: 2026-08-18T22:15:00) | Types: Intraventricular, Intraparenchymal, Subarachnoid, Epidural",
+    "char_count": 609
+  },
+  {
+    "chunk_id": "P002_medical_history_demographics_header_001",
+    "patient_id": "P002",
+    "patient_name": "Maryam Abdel-Rahman Khalil",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "DEMOGRAPHICS_HEADER",
+    "text": "[Patient: P002 - Maryam Abdel-Rahman Khalil | File: medical_history.txt | Section: DEMOGRAPHICS_HEADER]\nSYNTHETIC MEDICAL RECORD \u2014 FOR DEMONSTRATION PURPOSES ONLY\n============================================================\nPATIENT: Maryam Abdel-Rahman Khalil\nMRN: SYN-MRN-0002\nDOB: 1948-09-23\nAGE: 77 years\nSEX: Female\nADDRESS: 15 Corniche Road, Raml Station, Alexandria 21500\nPHONE: +20-3-555-0223\nEMERGENCY CONTACT: Omar Khalil (Son) \u2014 +20-3-555-0224",
+    "char_count": 453
+  },
+  {
+    "chunk_id": "P002_medical_history_chief_complaint_002",
+    "patient_id": "P002",
+    "patient_name": "Maryam Abdel-Rahman Khalil",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "CHIEF COMPLAINT",
+    "text": "[Patient: P002 - Maryam Abdel-Rahman Khalil | File: medical_history.txt | Section: CHIEF COMPLAINT]\nCHIEF COMPLAINT:\nFound unresponsive by family members with vomiting and suspected seizure activity. Duration unknown, last seen normal approximately 3 hours prior.",
+    "char_count": 263
+  },
+  {
+    "chunk_id": "P002_medical_history_history_of_present_illness_003",
+    "patient_id": "P002",
+    "patient_name": "Maryam Abdel-Rahman Khalil",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "HISTORY OF PRESENT ILLNESS",
+    "text": "[Patient: P002 - Maryam Abdel-Rahman Khalil | File: medical_history.txt | Section: HISTORY OF PRESENT ILLNESS]\nHISTORY OF PRESENT ILLNESS:\nMrs. Khalil is a 77-year-old female with advanced Alzheimer's disease (diagnosed 2018, moderate-severe stage) who was found by her son in a semi-conscious state at approximately 22:15 on 2026-08-18. The son reports returning home to find the patient on the floor of the living room, vomiting, with left-sided limb rigidity. She was moaning but not speaking coherently. Her baseline cognitive status was already significantly impaired due to Alzheimer's disease. The son called emergency services immediately. On EMS arrival, GCS was 9 (E2V2M5). Blood pressure was 210/115 mmHg. She was transported to the nearest emergency department.",
+    "char_count": 773
+  },
+  {
+    "chunk_id": "P002_medical_history_past_medical_history_004",
+    "patient_id": "P002",
+    "patient_name": "Maryam Abdel-Rahman Khalil",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "PAST MEDICAL HISTORY",
+    "text": "[Patient: P002 - Maryam Abdel-Rahman Khalil | File: medical_history.txt | Section: PAST MEDICAL HISTORY]\nPAST MEDICAL HISTORY:\n1. Alzheimer's Disease \u2014 diagnosed 2018, moderate-severe stage\n2. Hypertension \u2014 diagnosed 2003, poorly controlled despite multiple agents\n3. Chronic kidney disease, Stage 3a (eGFR 52)\n4. Osteoporosis \u2014 diagnosed 2016, on bisphosphonate\n5. Depression \u2014 on SSRI since 2019\n6. Hypothyroidism \u2014 on levothyroxine since 2010",
+    "char_count": 446
+  },
+  {
+    "chunk_id": "P002_medical_history_medications_005",
+    "patient_id": "P002",
+    "patient_name": "Maryam Abdel-Rahman Khalil",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "MEDICATIONS",
+    "text": "[Patient: P002 - Maryam Abdel-Rahman Khalil | File: medical_history.txt | Section: MEDICATIONS]\nMEDICATIONS:\n1. Donepezil 10 mg PO daily\n2. Memantine 20 mg PO daily\n3. Lisinopril 40 mg PO daily\n4. Hydrochlorothiazide 25 mg PO daily\n5. Nifedipine ER 60 mg PO daily\n6. Levothyroxine 75 mcg PO daily\n7. Alendronate 70 mg PO weekly\n8. Sertraline 50 mg PO daily\n9. Calcium + Vitamin D supplement",
+    "char_count": 390
+  },
+  {
+    "chunk_id": "P002_medical_history_allergies_006",
+    "patient_id": "P002",
+    "patient_name": "Maryam Abdel-Rahman Khalil",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "ALLERGIES",
+    "text": "[Patient: P002 - Maryam Abdel-Rahman Khalil | File: medical_history.txt | Section: ALLERGIES]\nALLERGIES:\nSulfa drugs \u2014 anaphylaxis (documented 1995)",
+    "char_count": 148
+  },
+  {
+    "chunk_id": "P002_medical_history_family_history_007",
+    "patient_id": "P002",
+    "patient_name": "Maryam Abdel-Rahman Khalil",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "FAMILY HISTORY",
+    "text": "[Patient: P002 - Maryam Abdel-Rahman Khalil | File: medical_history.txt | Section: FAMILY HISTORY]\nFAMILY HISTORY:\nFather \u2014 deceased age 69, hemorrhagic stroke\nMother \u2014 deceased age 85, dementia\nSister \u2014 alive, age 74, hypertension",
+    "char_count": 231
+  },
+  {
+    "chunk_id": "P002_medical_history_social_history_008",
+    "patient_id": "P002",
+    "patient_name": "Maryam Abdel-Rahman Khalil",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "SOCIAL HISTORY",
+    "text": "[Patient: P002 - Maryam Abdel-Rahman Khalil | File: medical_history.txt | Section: SOCIAL HISTORY]\nSOCIAL HISTORY:\nRetired schoolteacher. Widowed since 2015. Lives with son and daughter-in-law. Non-smoker. No alcohol use. Previously active in community but increasingly withdrawn over the past 3 years.",
+    "char_count": 302
+  },
+  {
+    "chunk_id": "P002_medical_history_functional_status_009",
+    "patient_id": "P002",
+    "patient_name": "Maryam Abdel-Rahman Khalil",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "FUNCTIONAL STATUS",
+    "text": "[Patient: P002 - Maryam Abdel-Rahman Khalil | File: medical_history.txt | Section: FUNCTIONAL STATUS]\nFUNCTIONAL STATUS:\nPrior to acute event: Dependent for most ADLs. MMSE 12/30 at last assessment (2026-01-20). Unable to manage medications, finances, or household tasks independently. Requires assistance with dressing and bathing. Continent of urine with prompting. Occasional wandering behavior.",
+    "char_count": 398
+  },
+  {
+    "chunk_id": "P002_medical_history_previous_neurological_events_010",
+    "patient_id": "P002",
+    "patient_name": "Maryam Abdel-Rahman Khalil",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "PREVIOUS NEUROLOGICAL EVENTS",
+    "text": "[Patient: P002 - Maryam Abdel-Rahman Khalil | File: medical_history.txt | Section: PREVIOUS NEUROLOGICAL EVENTS]\nPREVIOUS NEUROLOGICAL EVENTS:\nNo prior stroke or hemorrhage.\nTwo falls in the past 6 months (no head injury documented).",
+    "char_count": 233
+  },
+  {
+    "chunk_id": "P002_clinical_timeline_chronological_history_001",
+    "patient_id": "P002",
+    "patient_name": "Maryam Abdel-Rahman Khalil",
+    "source_file": "clinical_timeline.txt",
+    "source_type": "clinical_timeline",
+    "section": "CHRONOLOGICAL_HISTORY",
+    "text": "[Patient: P002 - Maryam Abdel-Rahman Khalil | File: clinical_timeline.txt | Section: CHRONOLOGICAL_HISTORY]\n2003-08-10  Diagnosed with hypertension. Started lisinopril 10 mg.\n2010-02-15  Hypothyroidism diagnosed. Started levothyroxine 50 mcg.\n2015-06-20  Husband passed away. Moved in with son Omar.\n2016-04-10  Osteoporosis diagnosed on DEXA scan. Started alendronate.\n2018-01-15  Family reports progressive memory loss over 2 years.\n2018-03-20  Neuropsychological evaluation. MMSE 19/30. Diagnosed Alzheimer's, mild-moderate.\n2018-04-01  Started donepezil 5 mg daily.\n2018-07-01  Donepezil 10 mg daily.\n2019-02-10  Depression diagnosed. Started sertraline 50 mg.\n2019-06-01  Memantine 10 mg added.\n2019-09-01  Memantine 20 mg daily.\n2020-11-15  MMSE 16/30. Increasing dependence on caregivers.\n2021-05-20  Lisinopril increased to 40 mg. HCTZ 25 mg added.\n2022-03-10  Nifedipine ER 60 mg added for resistant hypertension.\n2022-09-01  CKD Stage 3a documented (eGFR 52).\n2023-04-15  MMSE 14/30. Wandering episodes reported.\n2024-01-20  Brain MRI (T1): Severe bilateral hippocampal atrophy, significant ventricular enlargement.\n2025-06-10  Fall at home. No head injury. X-ray negative.\n2025-12-05  Second fall. Mild contusion on left arm. No head trauma.\n2026-01-20  MMSE 12/30. Moderate-severe stage confirmed.\n2026-04-15  Brain MRI (T1): Progressive atrophy. MMSE stable at 12/30.\n2026-08-10  Brain MRI (T1): Further progression. Scheduled follow-up.",
+    "char_count": 1450
+  },
+  {
+    "chunk_id": "P002_clinical_timeline_acute_presentation_timeline_002",
+    "patient_id": "P002",
+    "patient_name": "Maryam Abdel-Rahman Khalil",
+    "source_file": "clinical_timeline.txt",
+    "source_type": "clinical_timeline",
+    "section": "ACUTE_PRESENTATION_TIMELINE",
+    "text": "[Patient: P002 - Maryam Abdel-Rahman Khalil | File: clinical_timeline.txt | Section: ACUTE_PRESENTATION_TIMELINE]\n2026-08-18  22:15 \u2014 Found unresponsive. EMS called. BP 210/115. GCS 9.\n2026-08-18  23:00 \u2014 ED arrival. Emergent CT head ordered.",
+    "char_count": 242
+  },
+  {
+    "chunk_id": "P002_medication_history_current_medications_001",
+    "patient_id": "P002",
+    "patient_name": "Maryam Abdel-Rahman Khalil",
+    "source_file": "medication_history.txt",
+    "source_type": "medication_history",
+    "section": "CURRENT_MEDICATIONS",
+    "text": "[Patient: P002 - Maryam Abdel-Rahman Khalil | File: medication_history.txt | Section: CURRENT_MEDICATIONS]\nCurrent Medications:\n1. Donepezil 10 mg PO daily \u2014 since 2018-07-01\n2. Memantine 20 mg PO daily \u2014 since 2019-09-01\n3. Lisinopril 40 mg PO daily \u2014 since 2021-05-20\n4. Hydrochlorothiazide 25 mg PO daily \u2014 since 2021-05-20\n5. Nifedipine ER 60 mg PO daily \u2014 since 2022-03-10\n6. Levothyroxine 75 mcg PO daily \u2014 since 2012-05 (dose adjusted)\n7. Alendronate 70 mg PO weekly \u2014 since 2016-04-10\n8. Sertraline 50 mg PO daily \u2014 since 2019-02-10\n9. Calcium 500 mg + Vitamin D 1000 IU PO daily \u2014 since 2016-04-10\n\nNOTE: Patient is NOT on anticoagulation. No antiplatelet therapy.",
+    "char_count": 673
+  },
+  {
+    "chunk_id": "P002_alzheimer_assessment_cognitive_and_functional_scores_001",
+    "patient_id": "P002",
+    "patient_name": "Maryam Abdel-Rahman Khalil",
+    "source_file": "previous_alzheimer_assessment.txt",
+    "source_type": "alzheimer_assessment",
+    "section": "COGNITIVE_AND_FUNCTIONAL_SCORES",
+    "text": "[Patient: P002 - Maryam Abdel-Rahman Khalil | File: previous_alzheimer_assessment.txt | Section: COGNITIVE_AND_FUNCTIONAL_SCORES]\nAssessment Date: 2026-01-20\n\nMMSE Score: 12/30\n  Orientation: 3/10\n  Registration: 2/3\n  Attention/Calculation: 0/5\n  Recall: 0/3\n  Language: 5/8\n  Visuospatial: 2/1 (unable to copy intersecting pentagons)\n\nClock Drawing Test: Unable to attempt meaningfully.\n\nFunctional Assessment (Katz ADL): 2/6 \u2014 requires assistance with all ADLs except feeding and transfer.",
+    "char_count": 492
+  },
+  {
+    "chunk_id": "P002_alzheimer_assessment_clinical_impression_and_caregiver_report_002",
+    "patient_id": "P002",
+    "patient_name": "Maryam Abdel-Rahman Khalil",
+    "source_file": "previous_alzheimer_assessment.txt",
+    "source_type": "alzheimer_assessment",
+    "section": "CLINICAL_IMPRESSION_AND_CAREGIVER_REPORT",
+    "text": "[Patient: P002 - Maryam Abdel-Rahman Khalil | File: previous_alzheimer_assessment.txt | Section: CLINICAL_IMPRESSION_AND_CAREGIVER_REPORT]\nSYNTHETIC PREVIOUS ALZHEIMER ASSESSMENT \u2014 P002\n============================================================\n\nExaminer: Dr. Sara Ezzat (Geriatric Psychiatry)\n\nCaregiver Report:\nSon reports patient frequently does not recognize visitors, is unable to follow multi-step instructions, requires constant supervision, and has episodes of agitation in the evening. Sleep-wake cycle is disrupted. Occasional verbal outbursts. Continent of urine only with scheduled toileting.\n\nImpression:\nModerate-severe Alzheimer's disease. Significant functional decline over the past year. Continue current pharmacological therapy. Family counseling for caregiver burden. Consider palliative care referral.",
+    "char_count": 824
+  },
+  {
+    "chunk_id": "P002_neurological_events_neurological_and_stroke_profile_001",
+    "patient_id": "P002",
+    "patient_name": "Maryam Abdel-Rahman Khalil",
+    "source_file": "previous_neurological_events.txt",
+    "source_type": "neurological_events",
+    "section": "NEUROLOGICAL_AND_STROKE_PROFILE",
+    "text": "[Patient: P002 - Maryam Abdel-Rahman Khalil | File: previous_neurological_events.txt | Section: NEUROLOGICAL_AND_STROKE_PROFILE]\nSYNTHETIC PREVIOUS NEUROLOGICAL EVENTS \u2014 P002\n============================================================\nNo prior history of stroke or intracranial hemorrhage.\nNo prior seizures documented.\nFamily history notable for hemorrhagic stroke in father (deceased at 69).\n\nRisk factors for hemorrhage:\n- Poorly controlled hypertension (resistant to triple therapy)\n- Advanced age (77)\n- CKD Stage 3a (potential platelet dysfunction)\n- No anticoagulation or antiplatelet use\n- Two falls in the past 6 months (no documented head trauma)\n\nThis is the patient's FIRST intracranial hemorrhage event.",
+    "char_count": 717
+  },
+  {
+    "chunk_id": "P003_patient_profile_demographic_and_clinical_profile_001",
+    "patient_id": "P003",
+    "patient_name": "Youssef Ibrahim Mansour",
+    "source_file": "patient_profile.json",
+    "source_type": "patient_profile",
+    "section": "DEMOGRAPHIC_AND_CLINICAL_PROFILE",
+    "text": "[Patient: P003 - Youssef Ibrahim Mansour | File: patient_profile.json | Section: DEMOGRAPHIC_AND_CLINICAL_PROFILE]\nPATIENT PROFILE: Youssef Ibrahim Mansour (P003)\nAge: 76 | Sex: Male | DOB: 1950-01-07\nMRN: SYN-MRN-0003 | City: Tanta | Address: 88 Sharia El-Bahr, Downtown Tanta, Gharbia 31111\nPhone: +20-40-555-0331\nEmergency Contact: Hoda Ibrahim Mansour (Daughter) - +20-40-555-0332\nBaseline Condition: Alzheimer's Disease (Stage: Mild-Moderate, Diagnosed: 2022)\nCurrent Acute Condition: none",
+    "char_count": 494
+  },
+  {
+    "chunk_id": "P003_medical_history_demographics_header_001",
+    "patient_id": "P003",
+    "patient_name": "Youssef Ibrahim Mansour",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "DEMOGRAPHICS_HEADER",
+    "text": "[Patient: P003 - Youssef Ibrahim Mansour | File: medical_history.txt | Section: DEMOGRAPHICS_HEADER]\nSYNTHETIC MEDICAL RECORD \u2014 FOR DEMONSTRATION PURPOSES ONLY\n============================================================\nPATIENT: Youssef Ibrahim Mansour\nMRN: SYN-MRN-0003\nDOB: 1950-01-07\nAGE: 76 years\nSEX: Male\nADDRESS: 88 Sharia El-Bahr, Downtown Tanta, Gharbia 31111\nPHONE: +20-40-555-0331\nEMERGENCY CONTACT: Hoda Ibrahim Mansour (Daughter) \u2014 +20-40-555-0332",
+    "char_count": 461
+  },
+  {
+    "chunk_id": "P003_medical_history_chief_complaint_002",
+    "patient_id": "P003",
+    "patient_name": "Youssef Ibrahim Mansour",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "CHIEF COMPLAINT",
+    "text": "[Patient: P003 - Youssef Ibrahim Mansour | File: medical_history.txt | Section: CHIEF COMPLAINT]\nCHIEF COMPLAINT:\nScheduled outpatient neurology follow-up visit for Alzheimer's disease monitoring. No acute complaints.",
+    "char_count": 217
+  },
+  {
+    "chunk_id": "P003_medical_history_history_of_present_illness_003",
+    "patient_id": "P003",
+    "patient_name": "Youssef Ibrahim Mansour",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "HISTORY OF PRESENT ILLNESS",
+    "text": "[Patient: P003 - Youssef Ibrahim Mansour | File: medical_history.txt | Section: HISTORY OF PRESENT ILLNESS]\nHISTORY OF PRESENT ILLNESS:\nMr. Mansour is a 76-year-old male with a 4-year history of Alzheimer's disease (diagnosed 2022, currently mild-moderate stage) presenting for his scheduled 6-month follow-up. His daughter, who accompanies him to all appointments, reports gradual but noticeable cognitive decline since the last visit. She notes increased difficulty with word-finding, occasional disorientation in time, and a recent episode where he walked to the wrong apartment in his building. No new neurological symptoms. No falls. No headaches. No seizures. No weakness or sensory changes. No behavioral disturbances. Sleep remains adequate. Appetite is good.",
+    "char_count": 767
+  },
+  {
+    "chunk_id": "P003_medical_history_past_medical_history_004",
+    "patient_id": "P003",
+    "patient_name": "Youssef Ibrahim Mansour",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "PAST MEDICAL HISTORY",
+    "text": "[Patient: P003 - Youssef Ibrahim Mansour | File: medical_history.txt | Section: PAST MEDICAL HISTORY]\nPAST MEDICAL HISTORY:\n1. Alzheimer's Disease \u2014 diagnosed 2022, mild-moderate\n2. Hypertension \u2014 diagnosed 2010, well-controlled\n3. Gastroesophageal reflux disease \u2014 on PPI\n4. Bilateral cataracts \u2014 surgery 2019 (both eyes)\n5. Chronic low back pain \u2014 degenerative disc disease",
+    "char_count": 375
+  },
+  {
+    "chunk_id": "P003_medical_history_medications_005",
+    "patient_id": "P003",
+    "patient_name": "Youssef Ibrahim Mansour",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "MEDICATIONS",
+    "text": "[Patient: P003 - Youssef Ibrahim Mansour | File: medical_history.txt | Section: MEDICATIONS]\nMEDICATIONS:\n1. Donepezil 10 mg PO daily\n2. Memantine 10 mg PO daily\n3. Losartan 50 mg PO daily\n4. Omeprazole 20 mg PO daily\n5. Acetaminophen 500 mg PO PRN for back pain",
+    "char_count": 262
+  },
+  {
+    "chunk_id": "P003_medical_history_allergies_006",
+    "patient_id": "P003",
+    "patient_name": "Youssef Ibrahim Mansour",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "ALLERGIES",
+    "text": "[Patient: P003 - Youssef Ibrahim Mansour | File: medical_history.txt | Section: ALLERGIES]\nALLERGIES:\nNo known drug allergies.",
+    "char_count": 126
+  },
+  {
+    "chunk_id": "P003_medical_history_family_history_007",
+    "patient_id": "P003",
+    "patient_name": "Youssef Ibrahim Mansour",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "FAMILY HISTORY",
+    "text": "[Patient: P003 - Youssef Ibrahim Mansour | File: medical_history.txt | Section: FAMILY HISTORY]\nFAMILY HISTORY:\nMother \u2014 deceased age 82, \"memory problems\" (undiagnosed, likely dementia)\nFather \u2014 deceased age 75, myocardial infarction\nNo siblings.",
+    "char_count": 247
+  },
+  {
+    "chunk_id": "P003_medical_history_social_history_008",
+    "patient_id": "P003",
+    "patient_name": "Youssef Ibrahim Mansour",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "SOCIAL HISTORY",
+    "text": "[Patient: P003 - Youssef Ibrahim Mansour | File: medical_history.txt | Section: SOCIAL HISTORY]\nSOCIAL HISTORY:\nRetired pharmacist. Widower since 2017. Lives alone in apartment building where daughter also resides (different floor). Daughter checks on him twice daily. Non-smoker, lifetime. No alcohol use. Previously enjoyed reading and chess; now has difficulty sustaining attention for these activities.",
+    "char_count": 406
+  },
+  {
+    "chunk_id": "P003_medical_history_functional_status_009",
+    "patient_id": "P003",
+    "patient_name": "Youssef Ibrahim Mansour",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "FUNCTIONAL STATUS",
+    "text": "[Patient: P003 - Youssef Ibrahim Mansour | File: medical_history.txt | Section: FUNCTIONAL STATUS]\nFUNCTIONAL STATUS:\nIndependent with basic ADLs. Requires supervision for medication management (daughter uses pill organizer). Able to prepare simple meals. No longer drives (voluntarily stopped 2024). MMSE 20/30 at last assessment (2026-02-08).",
+    "char_count": 344
+  },
+  {
+    "chunk_id": "P003_clinical_timeline_chronological_history_001",
+    "patient_id": "P003",
+    "patient_name": "Youssef Ibrahim Mansour",
+    "source_file": "clinical_timeline.txt",
+    "source_type": "clinical_timeline",
+    "section": "CHRONOLOGICAL_HISTORY",
+    "text": "[Patient: P003 - Youssef Ibrahim Mansour | File: clinical_timeline.txt | Section: CHRONOLOGICAL_HISTORY]\n2010-05-15  Diagnosed with hypertension. Started losartan 50 mg.\n2015-08-20  GERD diagnosed. Started omeprazole 20 mg.\n2017-03-10  Wife passed away. Daughter began daily check-ins.\n2019-01-15  Bilateral cataract surgery (right eye).\n2019-04-20  Left eye cataract surgery.\n2021-09-01  Daughter notices father repeating stories, misplacing keys.\n2022-01-15  Initial cognitive evaluation. MMSE 24/30. Mild cognitive impairment suspected.\n2022-06-20  Follow-up neuropsychological testing. MMSE 23/30. Diagnosed Alzheimer's, mild stage.\n2022-07-01  Started donepezil 5 mg daily.\n2022-10-01  Donepezil 10 mg daily.\n2023-03-15  Memantine 5 mg added.\n2023-06-15  Memantine 10 mg daily.\n2024-01-20  MMSE 22/30. Stopped driving voluntarily.\n2024-07-15  Brain MRI (T1): Mild hippocampal atrophy bilaterally. Age-appropriate white matter changes.\n2025-02-08  MMSE 21/30. Mild functional decline noted.\n2025-08-15  MMSE 20/30 (stable). Continue monitoring.\n2026-02-08  MMSE 20/30. Mild-moderate stage. Follow-up brain MRI ordered.\n2026-08-20  Routine follow-up. Brain MRI (T1) performed for longitudinal comparison.",
+    "char_count": 1207
+  },
+  {
+    "chunk_id": "P003_medication_history_current_medications_001",
+    "patient_id": "P003",
+    "patient_name": "Youssef Ibrahim Mansour",
+    "source_file": "medication_history.txt",
+    "source_type": "medication_history",
+    "section": "CURRENT_MEDICATIONS",
+    "text": "[Patient: P003 - Youssef Ibrahim Mansour | File: medication_history.txt | Section: CURRENT_MEDICATIONS]\nCurrent Medications:\n1. Donepezil 10 mg PO daily \u2014 since 2022-10-01\n2. Memantine 10 mg PO daily \u2014 since 2023-06-15\n3. Losartan 50 mg PO daily \u2014 since 2010-05-15\n4. Omeprazole 20 mg PO daily \u2014 since 2015-08-20\n5. Acetaminophen 500 mg PO PRN \u2014 as needed for chronic back pain\n\nNo anticoagulation. No antiplatelet therapy. No antidiabetics.",
+    "char_count": 441
+  },
+  {
+    "chunk_id": "P003_alzheimer_assessment_cognitive_and_functional_scores_001",
+    "patient_id": "P003",
+    "patient_name": "Youssef Ibrahim Mansour",
+    "source_file": "previous_alzheimer_assessment.txt",
+    "source_type": "alzheimer_assessment",
+    "section": "COGNITIVE_AND_FUNCTIONAL_SCORES",
+    "text": "[Patient: P003 - Youssef Ibrahim Mansour | File: previous_alzheimer_assessment.txt | Section: COGNITIVE_AND_FUNCTIONAL_SCORES]\nAssessment Date: 2026-02-08\n\nMMSE Score: 20/30\n  Orientation: 7/10\n  Registration: 3/3\n  Attention/Calculation: 3/5\n  Recall: 1/3\n  Language: 5/8\n  Visuospatial: 1/1\n\nClock Drawing Test: Mildly abnormal. Numbers correctly placed but minute hand set incorrectly.\n\nFunctional Assessment (Katz ADL): 5/6 \u2014 requires supervision for medication management.",
+    "char_count": 477
+  },
+  {
+    "chunk_id": "P003_alzheimer_assessment_clinical_impression_and_caregiver_report_002",
+    "patient_id": "P003",
+    "patient_name": "Youssef Ibrahim Mansour",
+    "source_file": "previous_alzheimer_assessment.txt",
+    "source_type": "alzheimer_assessment",
+    "section": "CLINICAL_IMPRESSION_AND_CAREGIVER_REPORT",
+    "text": "[Patient: P003 - Youssef Ibrahim Mansour | File: previous_alzheimer_assessment.txt | Section: CLINICAL_IMPRESSION_AND_CAREGIVER_REPORT]\nSYNTHETIC PREVIOUS ALZHEIMER ASSESSMENT \u2014 P003\n============================================================\n\nExaminer: Dr. Amr Sobhy (Neurology)\n\nCaregiver Report:\nDaughter reports father remains largely independent but has increasing word-finding difficulties and occasional temporal disorientation. He sometimes forgets appointments but is able to use a calendar with prompting. No behavioral disturbances. No wandering. No falls.\n\nImpression:\nMild-moderate Alzheimer's disease. Stable MMSE over last 6 months. Continue current therapy. Order follow-up brain MRI for longitudinal volumetric comparison.",
+    "char_count": 740
+  },
+  {
+    "chunk_id": "P004_patient_profile_demographic_and_clinical_profile_001",
+    "patient_id": "P004",
+    "patient_name": "Samira Nabil Farouk",
+    "source_file": "patient_profile.json",
+    "source_type": "patient_profile",
+    "section": "DEMOGRAPHIC_AND_CLINICAL_PROFILE",
+    "text": "[Patient: P004 - Samira Nabil Farouk | File: patient_profile.json | Section: DEMOGRAPHIC_AND_CLINICAL_PROFILE]\nPATIENT PROFILE: Samira Nabil Farouk (P004)\nAge: 80 | Sex: Female | DOB: 1946-06-30\nMRN: SYN-MRN-0004 | City: Mansoura | Address: 22 Sharia El-Gomhoreya, Mansoura, Dakahlia 35516\nPhone: +20-50-555-0445\nEmergency Contact: Nabil Farouk (Husband) - +20-50-555-0446\nBaseline Condition: Alzheimer's Disease (Stage: Moderate, Diagnosed: 2019)\nCurrent Acute Condition: intracranial_hemorrhage (Onset: 2026-08-20T03:45:00) | Types: Epidural, Subdural",
+    "char_count": 553
+  },
+  {
+    "chunk_id": "P004_medical_history_demographics_header_001",
+    "patient_id": "P004",
+    "patient_name": "Samira Nabil Farouk",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "DEMOGRAPHICS_HEADER",
+    "text": "[Patient: P004 - Samira Nabil Farouk | File: medical_history.txt | Section: DEMOGRAPHICS_HEADER]\nSYNTHETIC MEDICAL RECORD \u2014 FOR DEMONSTRATION PURPOSES ONLY\n============================================================\nPATIENT: Samira Nabil Farouk\nMRN: SYN-MRN-0004\nDOB: 1946-06-30\nAGE: 80 years\nSEX: Female\nADDRESS: 22 Sharia El-Gomhoreya, Mansoura, Dakahlia 35516\nPHONE: +20-50-555-0445\nEMERGENCY CONTACT: Nabil Farouk (Husband) \u2014 +20-50-555-0446",
+    "char_count": 446
+  },
+  {
+    "chunk_id": "P004_medical_history_chief_complaint_002",
+    "patient_id": "P004",
+    "patient_name": "Samira Nabil Farouk",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "CHIEF COMPLAINT",
+    "text": "[Patient: P004 - Samira Nabil Farouk | File: medical_history.txt | Section: CHIEF COMPLAINT]\nCHIEF COMPLAINT:\nSudden severe headache followed by confusion and left-sided weakness. Onset approximately 2 hours prior to presentation.",
+    "char_count": 230
+  },
+  {
+    "chunk_id": "P004_medical_history_history_of_present_illness_003",
+    "patient_id": "P004",
+    "patient_name": "Samira Nabil Farouk",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "HISTORY OF PRESENT ILLNESS",
+    "text": "[Patient: P004 - Samira Nabil Farouk | File: medical_history.txt | Section: HISTORY OF PRESENT ILLNESS]\nHISTORY OF PRESENT ILLNESS:\nMrs. Farouk is an 80-year-old female with known Alzheimer's disease (diagnosed 2019, moderate stage) who developed sudden onset of severe headache at approximately 03:45 on 2026-08-20 while sleeping. Her husband was awakened by her crying out in pain. He found her clutching her head and appearing confused beyond her usual baseline. She vomited twice. He noticed she was not moving her left arm. She was able to speak but her words were incoherent. The husband immediately drove her to the emergency department. On arrival, blood pressure was 195/105 mmHg, heart rate 92 bpm. GCS was 12 (E3V4M5). Left-sided hemiparesis noted on examination.",
+    "char_count": 774
+  },
+  {
+    "chunk_id": "P004_medical_history_past_medical_history_004",
+    "patient_id": "P004",
+    "patient_name": "Samira Nabil Farouk",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "PAST MEDICAL HISTORY",
+    "text": "[Patient: P004 - Samira Nabil Farouk | File: medical_history.txt | Section: PAST MEDICAL HISTORY]\nPAST MEDICAL HISTORY:\n1. Alzheimer's Disease \u2014 diagnosed 2019, moderate stage\n2. Hypertension \u2014 diagnosed 1998, on medication, intermittently adherent\n3. Atrial fibrillation \u2014 diagnosed 2020, on warfarin\n4. Congestive heart failure \u2014 NYHA Class II, EF 45%\n5. Chronic obstructive pulmonary disease \u2014 mild, former smoker\n6. Osteoarthritis \u2014 bilateral knees\n7. Previous fall with occipital contusion (2025-11-15)",
+    "char_count": 507
+  },
+  {
+    "chunk_id": "P004_medical_history_medications_005",
+    "patient_id": "P004",
+    "patient_name": "Samira Nabil Farouk",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "MEDICATIONS",
+    "text": "[Patient: P004 - Samira Nabil Farouk | File: medical_history.txt | Section: MEDICATIONS]\nMEDICATIONS:\n1. Donepezil 10 mg PO daily\n2. Memantine 20 mg PO daily\n3. Warfarin 5 mg PO daily (target INR 2.0\u20133.0)\n4. Metoprolol succinate ER 50 mg PO daily\n5. Furosemide 20 mg PO daily\n6. Lisinopril 20 mg PO daily\n7. Tiotropium bromide inhaler 1 puff daily\n8. Celecoxib 200 mg PO daily PRN",
+    "char_count": 380
+  },
+  {
+    "chunk_id": "P004_medical_history_allergies_006",
+    "patient_id": "P004",
+    "patient_name": "Samira Nabil Farouk",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "ALLERGIES",
+    "text": "[Patient: P004 - Samira Nabil Farouk | File: medical_history.txt | Section: ALLERGIES]\nALLERGIES:\nCodeine \u2014 nausea and vomiting",
+    "char_count": 127
+  },
+  {
+    "chunk_id": "P004_medical_history_family_history_007",
+    "patient_id": "P004",
+    "patient_name": "Samira Nabil Farouk",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "FAMILY HISTORY",
+    "text": "[Patient: P004 - Samira Nabil Farouk | File: medical_history.txt | Section: FAMILY HISTORY]\nFAMILY HISTORY:\nFather \u2014 deceased age 72, stroke (type unknown)\nMother \u2014 deceased age 88, congestive heart failure\nBrother \u2014 deceased age 65, liver cirrhosis",
+    "char_count": 249
+  },
+  {
+    "chunk_id": "P004_medical_history_social_history_008",
+    "patient_id": "P004",
+    "patient_name": "Samira Nabil Farouk",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "SOCIAL HISTORY",
+    "text": "[Patient: P004 - Samira Nabil Farouk | File: medical_history.txt | Section: SOCIAL HISTORY]\nSOCIAL HISTORY:\nRetired housewife. Lives with husband (age 83, partially deaf). Former smoker (quit 2005, 15 pack-year history). No alcohol use. Three adult children, all live in other cities. Home health aide visits three times per week.",
+    "char_count": 330
+  },
+  {
+    "chunk_id": "P004_medical_history_functional_status_009",
+    "patient_id": "P004",
+    "patient_name": "Samira Nabil Farouk",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "FUNCTIONAL STATUS",
+    "text": "[Patient: P004 - Samira Nabil Farouk | File: medical_history.txt | Section: FUNCTIONAL STATUS]\nFUNCTIONAL STATUS:\nPrior to acute event: Required assistance with most ADLs. Husband and home aide are primary caregivers. MMSE 15/30 at last assessment (2026-05-10). Uses a walker for ambulation. Falls risk \u2014 has fallen twice in the past year.",
+    "char_count": 339
+  },
+  {
+    "chunk_id": "P004_medical_history_previous_neurological_events_010",
+    "patient_id": "P004",
+    "patient_name": "Samira Nabil Farouk",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "PREVIOUS NEUROLOGICAL EVENTS",
+    "text": "[Patient: P004 - Samira Nabil Farouk | File: medical_history.txt | Section: PREVIOUS NEUROLOGICAL EVENTS]\nPREVIOUS NEUROLOGICAL EVENTS:\nFall with occipital contusion (2025-11-15) \u2014 CT head at that time was reported as negative for acute hemorrhage but showed age-appropriate atrophy.\nNo prior stroke.",
+    "char_count": 300
+  },
+  {
+    "chunk_id": "P004_medical_history_critical_note__anticoagulation_011",
+    "patient_id": "P004",
+    "patient_name": "Samira Nabil Farouk",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "CRITICAL NOTE \u2014 ANTICOAGULATION",
+    "text": "[Patient: P004 - Samira Nabil Farouk | File: medical_history.txt | Section: CRITICAL NOTE \u2014 ANTICOAGULATION]\nCRITICAL NOTE \u2014 ANTICOAGULATION:\nPatient is on warfarin with target INR 2.0\u20133.0 for atrial fibrillation. Last INR checked 2026-08-15 was 2.8. Anticoagulation may be a contributing factor to the hemorrhagic event.",
+    "char_count": 321
+  },
+  {
+    "chunk_id": "P004_clinical_timeline_chronological_history_001",
+    "patient_id": "P004",
+    "patient_name": "Samira Nabil Farouk",
+    "source_file": "clinical_timeline.txt",
+    "source_type": "clinical_timeline",
+    "section": "CHRONOLOGICAL_HISTORY",
+    "text": "[Patient: P004 - Samira Nabil Farouk | File: clinical_timeline.txt | Section: CHRONOLOGICAL_HISTORY]\n1998-02-20  Diagnosed with hypertension. Started lisinopril 10 mg.\n2005-06-01  Quit smoking (15 pack-year history).\n2010-10-15  Mild COPD diagnosed. Started tiotropium inhaler.\n2015-03-20  Osteoarthritis bilateral knees. Started celecoxib PRN.\n2017-09-01  Family notices progressive forgetfulness.\n2019-01-15  Neuropsychological evaluation. MMSE 21/30. Alzheimer's disease diagnosed, mild stage.\n2019-02-01  Started donepezil 5 mg daily.\n2019-05-01  Donepezil 10 mg daily.\n2020-04-10  Atrial fibrillation diagnosed during hospitalization for CHF exacerbation.\n2020-04-15  Started warfarin. Target INR 2.0\u20133.0.\n2020-04-20  Started metoprolol succinate ER 50 mg and furosemide 20 mg.\n2020-08-01  Memantine 10 mg added.\n2020-11-01  Memantine 20 mg daily.\n2021-06-15  MMSE 19/30. CHF stable. EF 45% on echo.\n2022-04-10  MMSE 17/30. Increased caregiver support.\n2022-09-01  Lisinopril increased to 20 mg.\n2023-06-20  Brain MRI (T1): Moderate global atrophy. Hippocampal atrophy bilateral.\n2024-01-15  MMSE 16/30. Walker prescribed for mobility.\n2024-07-20  Brain MRI (T1): Progressive atrophy.\n2025-06-10  Brain MRI (T1): Further progression. MMSE 15/30.\n2025-11-15  Fall at home. Occipital contusion. CT head negative for acute hemorrhage.\n2026-05-10  MMSE 15/30 (stable). INR checked \u2014 2.4. Warfarin dose maintained.\n2026-08-15  INR checked \u2014 2.8 (within target range).",
+    "char_count": 1467
+  },
+  {
+    "chunk_id": "P004_clinical_timeline_acute_presentation_timeline_002",
+    "patient_id": "P004",
+    "patient_name": "Samira Nabil Farouk",
+    "source_file": "clinical_timeline.txt",
+    "source_type": "clinical_timeline",
+    "section": "ACUTE_PRESENTATION_TIMELINE",
+    "text": "[Patient: P004 - Samira Nabil Farouk | File: clinical_timeline.txt | Section: ACUTE_PRESENTATION_TIMELINE]\n2026-08-20  03:45 \u2014 Sudden severe headache, vomiting, left-sided weakness. Husband drives to ED.\n2026-08-20  04:30 \u2014 ED arrival. BP 195/105. GCS 12. Emergent CT head ordered.",
+    "char_count": 281
+  },
+  {
+    "chunk_id": "P004_medication_history_current_medications_001",
+    "patient_id": "P004",
+    "patient_name": "Samira Nabil Farouk",
+    "source_file": "medication_history.txt",
+    "source_type": "medication_history",
+    "section": "CURRENT_MEDICATIONS",
+    "text": "[Patient: P004 - Samira Nabil Farouk | File: medication_history.txt | Section: CURRENT_MEDICATIONS]\nCurrent Medications:\n1. Donepezil 10 mg PO daily \u2014 since 2019-05-01\n2. Memantine 20 mg PO daily \u2014 since 2020-11-01\n3. Warfarin 5 mg PO daily \u2014 since 2020-04-15 (INR 2.8 on 2026-08-15)\n4. Metoprolol succinate ER 50 mg PO daily \u2014 since 2020-04-20\n5. Furosemide 20 mg PO daily \u2014 since 2020-04-20\n6. Lisinopril 20 mg PO daily \u2014 since 2022-09-01\n7. Tiotropium bromide 18 mcg inhaler daily \u2014 since 2010-10-15\n8. Celecoxib 200 mg PO PRN \u2014 since 2015-03-20\n\nCRITICAL: Patient is on warfarin anticoagulation. Last INR 2.8.",
+    "char_count": 613
+  },
+  {
+    "chunk_id": "P004_alzheimer_assessment_cognitive_and_functional_scores_001",
+    "patient_id": "P004",
+    "patient_name": "Samira Nabil Farouk",
+    "source_file": "previous_alzheimer_assessment.txt",
+    "source_type": "alzheimer_assessment",
+    "section": "COGNITIVE_AND_FUNCTIONAL_SCORES",
+    "text": "[Patient: P004 - Samira Nabil Farouk | File: previous_alzheimer_assessment.txt | Section: COGNITIVE_AND_FUNCTIONAL_SCORES]\nAssessment Date: 2026-05-10\n\nMMSE Score: 15/30\n  Orientation: 4/10\n  Registration: 3/3\n  Attention/Calculation: 1/5\n  Recall: 0/3\n  Language: 5/8\n  Visuospatial: 2/1 (attempted but unable to complete pentagons)\n\nClock Drawing Test: Severely abnormal. Numbers clustered on one side. Hands absent.\n\nFunctional Assessment (Katz ADL): 2/6 \u2014 requires assistance with bathing, dressing, toileting, and transfers.",
+    "char_count": 529
+  },
+  {
+    "chunk_id": "P004_alzheimer_assessment_clinical_impression_and_caregiver_report_002",
+    "patient_id": "P004",
+    "patient_name": "Samira Nabil Farouk",
+    "source_file": "previous_alzheimer_assessment.txt",
+    "source_type": "alzheimer_assessment",
+    "section": "CLINICAL_IMPRESSION_AND_CAREGIVER_REPORT",
+    "text": "[Patient: P004 - Samira Nabil Farouk | File: previous_alzheimer_assessment.txt | Section: CLINICAL_IMPRESSION_AND_CAREGIVER_REPORT]\nSYNTHETIC PREVIOUS ALZHEIMER ASSESSMENT \u2014 P004\n============================================================\n\nExaminer: Dr. Layla Hamdi (Neurology)\n\nCaregiver Report:\nHusband reports wife requires constant supervision. She frequently does not recognize grandchildren during video calls. She has periods of agitation, particularly in the late afternoon. She can still feed herself but requires pureed consistency for safety. Ambulatory with walker but unsteady.\n\nImpression:\nModerate Alzheimer's disease. Stable MMSE compared to 2024. Continue current therapy. Home health aide visits adequate. Falls prevention measures reinforced. Warfarin management ongoing \u2014 discuss hemorrhagic risk with cardiology.",
+    "char_count": 834
+  },
+  {
+    "chunk_id": "P004_neurological_events_neurological_and_stroke_profile_001",
+    "patient_id": "P004",
+    "patient_name": "Samira Nabil Farouk",
+    "source_file": "previous_neurological_events.txt",
+    "source_type": "neurological_events",
+    "section": "NEUROLOGICAL_AND_STROKE_PROFILE",
+    "text": "[Patient: P004 - Samira Nabil Farouk | File: previous_neurological_events.txt | Section: NEUROLOGICAL_AND_STROKE_PROFILE]\nSYNTHETIC PREVIOUS NEUROLOGICAL EVENTS \u2014 P004\n============================================================\n2025-11-15: Fall at home with occipital contusion.\n  - CT head performed same day: No acute intracranial hemorrhage.\n  - Mild scalp hematoma posteriorly. No skull fracture.\n  - Known cerebral atrophy noted.\n  - INR at time of fall: 2.1 (within target).\n  - Warfarin continued without interruption.\n\nNo prior intracranial hemorrhage.\nNo prior stroke.\nNo seizures.\n\nRisk factors for hemorrhage:\n- Warfarin anticoagulation (INR 2.8 most recently)\n- Advanced age (80 years)\n- Hypertension (intermittently poorly controlled)\n- Previous fall with head impact\n- Atrial fibrillation\n- Congestive heart failure",
+    "char_count": 830
+  },
+  {
+    "chunk_id": "P005_patient_profile_demographic_and_clinical_profile_001",
+    "patient_id": "P005",
+    "patient_name": "Khaled Mustafa Osman",
+    "source_file": "patient_profile.json",
+    "source_type": "patient_profile",
+    "section": "DEMOGRAPHIC_AND_CLINICAL_PROFILE",
+    "text": "[Patient: P005 - Khaled Mustafa Osman | File: patient_profile.json | Section: DEMOGRAPHIC_AND_CLINICAL_PROFILE]\nPATIENT PROFILE: Khaled Mustafa Osman (P005)\nAge: 74 | Sex: Male | DOB: 1951-11-18\nMRN: SYN-MRN-0005 | City: Aswan | Address: 5 Sharia El-Souk, Aswan 81511\nPhone: +20-97-555-0556\nEmergency Contact: Laila Osman (Wife) - +20-97-555-0557\nBaseline Condition: Alzheimer's Disease (Stage: Mild, Diagnosed: 2023)\nCurrent Acute Condition: ischemic_stroke (Onset: 2026-08-19T09:00:00)",
+    "char_count": 487
+  },
+  {
+    "chunk_id": "P005_medical_history_demographics_header_001",
+    "patient_id": "P005",
+    "patient_name": "Khaled Mustafa Osman",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "DEMOGRAPHICS_HEADER",
+    "text": "[Patient: P005 - Khaled Mustafa Osman | File: medical_history.txt | Section: DEMOGRAPHICS_HEADER]\nSYNTHETIC MEDICAL RECORD \u2014 FOR DEMONSTRATION PURPOSES ONLY\n============================================================\nPATIENT: Khaled Mustafa Osman\nMRN: SYN-MRN-0005\nDOB: 1951-11-18\nAGE: 74 years\nSEX: Male\nADDRESS: 5 Sharia El-Souk, Aswan 81511\nPHONE: +20-97-555-0556\nEMERGENCY CONTACT: Laila Osman (Wife) \u2014 +20-97-555-0557",
+    "char_count": 423
+  },
+  {
+    "chunk_id": "P005_medical_history_chief_complaint_002",
+    "patient_id": "P005",
+    "patient_name": "Khaled Mustafa Osman",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "CHIEF COMPLAINT",
+    "text": "[Patient: P005 - Khaled Mustafa Osman | File: medical_history.txt | Section: CHIEF COMPLAINT]\nCHIEF COMPLAINT:\nSudden onset of left facial droop and left arm/leg weakness while eating breakfast.",
+    "char_count": 194
+  },
+  {
+    "chunk_id": "P005_medical_history_history_of_present_illness_003",
+    "patient_id": "P005",
+    "patient_name": "Khaled Mustafa Osman",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "HISTORY OF PRESENT ILLNESS",
+    "text": "[Patient: P005 - Khaled Mustafa Osman | File: medical_history.txt | Section: HISTORY OF PRESENT ILLNESS]\nHISTORY OF PRESENT ILLNESS:\nMr. Osman is a 74-year-old male with recently diagnosed Alzheimer's disease (2023, mild stage) who was eating breakfast at approximately 09:00 on 2026-08-19 when his wife noticed his face drooping on the left side and food falling from his mouth. He attempted to stand but his left leg buckled. His left arm hung limply. His speech became slurred but he could still form words. He was alert and aware of his deficit. No headache reported. No vomiting. No loss of consciousness. No seizure activity. Wife called emergency services. EMS arrived within 15 minutes. NIH Stroke Scale estimated at 10. Patient transported to stroke center.",
+    "char_count": 766
+  },
+  {
+    "chunk_id": "P005_medical_history_past_medical_history_004",
+    "patient_id": "P005",
+    "patient_name": "Khaled Mustafa Osman",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "PAST MEDICAL HISTORY",
+    "text": "[Patient: P005 - Khaled Mustafa Osman | File: medical_history.txt | Section: PAST MEDICAL HISTORY]\nPAST MEDICAL HISTORY:\n1. Alzheimer's Disease \u2014 diagnosed 2023, mild stage\n2. Hypertension \u2014 diagnosed 2005\n3. Type 2 Diabetes Mellitus \u2014 diagnosed 2010\n4. Peripheral artery disease \u2014 claudication, diagnosed 2020\n5. Former heavy smoker (quit 2018)",
+    "char_count": 345
+  },
+  {
+    "chunk_id": "P005_medical_history_medications_005",
+    "patient_id": "P005",
+    "patient_name": "Khaled Mustafa Osman",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "MEDICATIONS",
+    "text": "[Patient: P005 - Khaled Mustafa Osman | File: medical_history.txt | Section: MEDICATIONS]\nMEDICATIONS:\n1. Donepezil 10 mg PO daily\n2. Valsartan 160 mg PO daily\n3. Metformin 850 mg PO twice daily\n4. Glimepiride 2 mg PO daily\n5. Aspirin 81 mg PO daily\n6. Cilostazol 100 mg PO twice daily (PAD)",
+    "char_count": 291
+  },
+  {
+    "chunk_id": "P005_medical_history_allergies_006",
+    "patient_id": "P005",
+    "patient_name": "Khaled Mustafa Osman",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "ALLERGIES",
+    "text": "[Patient: P005 - Khaled Mustafa Osman | File: medical_history.txt | Section: ALLERGIES]\nALLERGIES:\nNo known drug allergies.",
+    "char_count": 123
+  },
+  {
+    "chunk_id": "P005_medical_history_family_history_007",
+    "patient_id": "P005",
+    "patient_name": "Khaled Mustafa Osman",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "FAMILY HISTORY",
+    "text": "[Patient: P005 - Khaled Mustafa Osman | File: medical_history.txt | Section: FAMILY HISTORY]\nFAMILY HISTORY:\nFather \u2014 deceased age 66, myocardial infarction\nMother \u2014 alive, age 95, mild cognitive impairment\nBrother \u2014 alive, age 71, type 2 diabetes and peripheral vascular disease",
+    "char_count": 279
+  },
+  {
+    "chunk_id": "P005_medical_history_social_history_008",
+    "patient_id": "P005",
+    "patient_name": "Khaled Mustafa Osman",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "SOCIAL HISTORY",
+    "text": "[Patient: P005 - Khaled Mustafa Osman | File: medical_history.txt | Section: SOCIAL HISTORY]\nSOCIAL HISTORY:\nFormer Nile tour guide and boatman. Retired 2020 due to claudication. Lives with wife in a ground-floor apartment. Former heavy smoker (40 pack-year history, quit 2018). Social alcohol use, stopped 2020. Wife is primary companion; mild Alzheimer's has not yet significantly impacted their daily routine.",
+    "char_count": 412
+  },
+  {
+    "chunk_id": "P005_medical_history_functional_status_009",
+    "patient_id": "P005",
+    "patient_name": "Khaled Mustafa Osman",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "FUNCTIONAL STATUS",
+    "text": "[Patient: P005 - Khaled Mustafa Osman | File: medical_history.txt | Section: FUNCTIONAL STATUS]\nFUNCTIONAL STATUS:\nPrior to acute event: Largely independent. MMSE 25/30 at last assessment (2026-06-01). Mild short-term memory difficulties. Still manages personal finances with wife's oversight. Drives short distances to local market.",
+    "char_count": 333
+  },
+  {
+    "chunk_id": "P005_clinical_timeline_chronological_history_001",
+    "patient_id": "P005",
+    "patient_name": "Khaled Mustafa Osman",
+    "source_file": "clinical_timeline.txt",
+    "source_type": "clinical_timeline",
+    "section": "CHRONOLOGICAL_HISTORY",
+    "text": "[Patient: P005 - Khaled Mustafa Osman | File: clinical_timeline.txt | Section: CHRONOLOGICAL_HISTORY]\n2005-09-10  Diagnosed with hypertension. Started valsartan 80 mg.\n2010-03-15  Type 2 Diabetes diagnosed. Started metformin 500 mg BID.\n2015-01-20  Valsartan increased to 160 mg. Metformin increased to 850 mg BID.\n2018-04-01  Quit smoking after 40 pack-year history.\n2019-08-15  Glimepiride 2 mg added for glycemic control.\n2020-06-10  Peripheral artery disease diagnosed. Claudication in both calves.\n2020-07-01  Started aspirin 81 mg and cilostazol 100 mg BID. Retired from work.\n2023-01-20  Wife notices husband occasionally forgetting recent conversations.\n2023-05-15  Neuropsychological evaluation. MMSE 26/30. Diagnosed Alzheimer's, mild stage.\n2023-06-01  Started donepezil 5 mg daily.\n2023-09-01  Donepezil 10 mg daily.\n2024-06-20  MMSE 26/30 (stable). Continue monitoring.\n2024-12-15  Brain MRI (T1): Mild hippocampal volume loss bilaterally.\n2025-06-01  MMSE 25/30. Mild progression noted.\n2026-06-01  MMSE 25/30 (stable). Brain MRI (T1) scheduled for longitudinal follow-up.",
+    "char_count": 1086
+  },
+  {
+    "chunk_id": "P005_clinical_timeline_acute_presentation_timeline_002",
+    "patient_id": "P005",
+    "patient_name": "Khaled Mustafa Osman",
+    "source_file": "clinical_timeline.txt",
+    "source_type": "clinical_timeline",
+    "section": "ACUTE_PRESENTATION_TIMELINE",
+    "text": "[Patient: P005 - Khaled Mustafa Osman | File: clinical_timeline.txt | Section: ACUTE_PRESENTATION_TIMELINE]\n2026-08-19  09:00 \u2014 Sudden left facial droop, left-sided weakness during breakfast.\n2026-08-19  09:15 \u2014 EMS arrival. NIHSS ~10. Transport to stroke center.\n2026-08-19  09:45 \u2014 ED arrival. Stroke protocol activated.\n2026-08-19  10:30 \u2014 Brain MRI (ADC + TRACE) for acute stroke evaluation.\n2026-08-19  11:00 \u2014 Brain MRI (T1) for Alzheimer's reassessment.",
+    "char_count": 460
+  },
+  {
+    "chunk_id": "P005_medication_history_current_medications_001",
+    "patient_id": "P005",
+    "patient_name": "Khaled Mustafa Osman",
+    "source_file": "medication_history.txt",
+    "source_type": "medication_history",
+    "section": "CURRENT_MEDICATIONS",
+    "text": "[Patient: P005 - Khaled Mustafa Osman | File: medication_history.txt | Section: CURRENT_MEDICATIONS]\nCurrent Medications:\n1. Donepezil 10 mg PO daily \u2014 since 2023-09-01\n2. Valsartan 160 mg PO daily \u2014 since 2015-01-20\n3. Metformin 850 mg PO BID \u2014 since 2015-01-20\n4. Glimepiride 2 mg PO daily \u2014 since 2019-08-15\n5. Aspirin 81 mg PO daily \u2014 since 2020-07-01\n6. Cilostazol 100 mg PO BID \u2014 since 2020-07-01\n\nNo anticoagulation. No memantine (not yet indicated for mild stage).",
+    "char_count": 472
+  },
+  {
+    "chunk_id": "P005_alzheimer_assessment_cognitive_and_functional_scores_001",
+    "patient_id": "P005",
+    "patient_name": "Khaled Mustafa Osman",
+    "source_file": "previous_alzheimer_assessment.txt",
+    "source_type": "alzheimer_assessment",
+    "section": "COGNITIVE_AND_FUNCTIONAL_SCORES",
+    "text": "[Patient: P005 - Khaled Mustafa Osman | File: previous_alzheimer_assessment.txt | Section: COGNITIVE_AND_FUNCTIONAL_SCORES]\nAssessment Date: 2026-06-01\n\nMMSE Score: 25/30\n  Orientation: 9/10\n  Registration: 3/3\n  Attention/Calculation: 4/5\n  Recall: 2/3\n  Language: 6/8\n  Visuospatial: 1/1\n\nClock Drawing Test: Normal. Numbers and hands correctly placed.\n\nFunctional Assessment (Katz ADL): 6/6 \u2014 fully independent.",
+    "char_count": 414
+  },
+  {
+    "chunk_id": "P005_alzheimer_assessment_clinical_impression_and_caregiver_report_002",
+    "patient_id": "P005",
+    "patient_name": "Khaled Mustafa Osman",
+    "source_file": "previous_alzheimer_assessment.txt",
+    "source_type": "alzheimer_assessment",
+    "section": "CLINICAL_IMPRESSION_AND_CAREGIVER_REPORT",
+    "text": "[Patient: P005 - Khaled Mustafa Osman | File: previous_alzheimer_assessment.txt | Section: CLINICAL_IMPRESSION_AND_CAREGIVER_REPORT]\nSYNTHETIC PREVIOUS ALZHEIMER ASSESSMENT \u2014 P005\n============================================================\n\nExaminer: Dr. Hesham Badawi (Neurology)\n\nCaregiver Report:\nWife reports husband occasionally repeats questions and sometimes forgets names of acquaintances. He still manages their daily routine, drives to the market, and participates in social activities. No behavioral disturbances. No wandering. No agitation.\n\nImpression:\nMild Alzheimer's disease. Cognitively stable over the past year. Continue donepezil. Consider adding memantine if further decline is noted. Brain MRI scheduled for longitudinal volumetric assessment.",
+    "char_count": 766
+  },
+  {
+    "chunk_id": "P005_stroke_history_neurological_and_stroke_profile_001",
+    "patient_id": "P005",
+    "patient_name": "Khaled Mustafa Osman",
+    "source_file": "previous_stroke_history.txt",
+    "source_type": "stroke_history",
+    "section": "NEUROLOGICAL_AND_STROKE_PROFILE",
+    "text": "[Patient: P005 - Khaled Mustafa Osman | File: previous_stroke_history.txt | Section: NEUROLOGICAL_AND_STROKE_PROFILE]\nSYNTHETIC PREVIOUS STROKE/TIA HISTORY \u2014 P005\n============================================================\nNo prior stroke or TIA documented.\nSignificant cerebrovascular risk profile:\n- Hypertension (21 years)\n- Type 2 Diabetes Mellitus (16 years)\n- Former heavy smoker (40 pack-years, quit 8 years ago)\n- Peripheral artery disease (generalized atherosclerosis indicator)\n- On aspirin for secondary cardiovascular prevention\n\nThis is the patient's FIRST cerebrovascular event.",
+    "char_count": 593
+  },
+  {
+    "chunk_id": "P006_patient_profile_demographic_and_clinical_profile_001",
+    "patient_id": "P006",
+    "patient_name": "Nadia Saeed Abdallah",
+    "source_file": "patient_profile.json",
+    "source_type": "patient_profile",
+    "section": "DEMOGRAPHIC_AND_CLINICAL_PROFILE",
+    "text": "[Patient: P006 - Nadia Saeed Abdallah | File: patient_profile.json | Section: DEMOGRAPHIC_AND_CLINICAL_PROFILE]\nPATIENT PROFILE: Nadia Saeed Abdallah (P006)\nAge: 71 | Sex: Female | DOB: 1955-03-25\nMRN: SYN-MRN-0006 | City: Luxor | Address: 101 Sharia El-Karnak, East Bank, Luxor 85951\nPhone: +20-95-555-0669\nEmergency Contact: Tarek Abdallah (Son) - +20-95-555-0670\nBaseline Condition: Alzheimer's Disease (Stage: Mild, Diagnosed: 2024)\nCurrent Acute Condition: none",
+    "char_count": 466
+  },
+  {
+    "chunk_id": "P006_medical_history_demographics_header_001",
+    "patient_id": "P006",
+    "patient_name": "Nadia Saeed Abdallah",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "DEMOGRAPHICS_HEADER",
+    "text": "[Patient: P006 - Nadia Saeed Abdallah | File: medical_history.txt | Section: DEMOGRAPHICS_HEADER]\nSYNTHETIC MEDICAL RECORD \u2014 FOR DEMONSTRATION PURPOSES ONLY\n============================================================\nPATIENT: Nadia Saeed Abdallah\nMRN: SYN-MRN-0006\nDOB: 1955-03-25\nAGE: 71 years\nSEX: Female\nADDRESS: 101 Sharia El-Karnak, East Bank, Luxor 85951\nPHONE: +20-95-555-0669\nEMERGENCY CONTACT: Tarek Abdallah (Son) \u2014 +20-95-555-0670",
+    "char_count": 442
+  },
+  {
+    "chunk_id": "P006_medical_history_chief_complaint_002",
+    "patient_id": "P006",
+    "patient_name": "Nadia Saeed Abdallah",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "CHIEF COMPLAINT",
+    "text": "[Patient: P006 - Nadia Saeed Abdallah | File: medical_history.txt | Section: CHIEF COMPLAINT]\nCHIEF COMPLAINT:\nRoutine cognitive follow-up. Son reports recent episodes of getting lost in familiar neighborhood.",
+    "char_count": 209
+  },
+  {
+    "chunk_id": "P006_medical_history_history_of_present_illness_003",
+    "patient_id": "P006",
+    "patient_name": "Nadia Saeed Abdallah",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "HISTORY OF PRESENT ILLNESS",
+    "text": "[Patient: P006 - Nadia Saeed Abdallah | File: medical_history.txt | Section: HISTORY OF PRESENT ILLNESS]\nHISTORY OF PRESENT ILLNESS:\nMrs. Abdallah is a 71-year-old female with recently diagnosed Alzheimer's disease (2024, mild stage) presenting for her scheduled follow-up appointment. Her son reports that over the past 3 months, she has had two episodes of becoming disoriented while walking to the nearby market, a route she has taken for over 30 years. On one occasion, a neighbor found her and walked her home. She also forgot her son's birthday for the first time. She denies any new symptoms. No headaches. No weakness. No vision changes. No falls. She remains generally pleasant and engaged, though conversations tend to loop.",
+    "char_count": 734
+  },
+  {
+    "chunk_id": "P006_medical_history_past_medical_history_004",
+    "patient_id": "P006",
+    "patient_name": "Nadia Saeed Abdallah",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "PAST MEDICAL HISTORY",
+    "text": "[Patient: P006 - Nadia Saeed Abdallah | File: medical_history.txt | Section: PAST MEDICAL HISTORY]\nPAST MEDICAL HISTORY:\n1. Alzheimer's Disease \u2014 diagnosed 2024, mild stage\n2. Hypertension \u2014 diagnosed 2012, well-controlled\n3. Dyslipidemia \u2014 on statin\n4. Vitamin D deficiency \u2014 on supplementation\n5. Anxiety disorder \u2014 managed with low-dose SSRI",
+    "char_count": 344
+  },
+  {
+    "chunk_id": "P006_medical_history_medications_005",
+    "patient_id": "P006",
+    "patient_name": "Nadia Saeed Abdallah",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "MEDICATIONS",
+    "text": "[Patient: P006 - Nadia Saeed Abdallah | File: medical_history.txt | Section: MEDICATIONS]\nMEDICATIONS:\n1. Donepezil 5 mg PO daily (started 3 months ago)\n2. Amlodipine 5 mg PO daily\n3. Rosuvastatin 10 mg PO daily\n4. Cholecalciferol 2000 IU PO daily\n5. Escitalopram 5 mg PO daily",
+    "char_count": 277
+  },
+  {
+    "chunk_id": "P006_medical_history_allergies_006",
+    "patient_id": "P006",
+    "patient_name": "Nadia Saeed Abdallah",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "ALLERGIES",
+    "text": "[Patient: P006 - Nadia Saeed Abdallah | File: medical_history.txt | Section: ALLERGIES]\nALLERGIES:\nIbuprofen \u2014 gastrointestinal upset",
+    "char_count": 133
+  },
+  {
+    "chunk_id": "P006_medical_history_family_history_007",
+    "patient_id": "P006",
+    "patient_name": "Nadia Saeed Abdallah",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "FAMILY HISTORY",
+    "text": "[Patient: P006 - Nadia Saeed Abdallah | File: medical_history.txt | Section: FAMILY HISTORY]\nFAMILY HISTORY:\nMother \u2014 deceased age 79, \"senility\" (likely dementia, undiagnosed)\nFather \u2014 deceased age 83, cardiac disease\nSister \u2014 alive, age 68, healthy",
+    "char_count": 250
+  },
+  {
+    "chunk_id": "P006_medical_history_social_history_008",
+    "patient_id": "P006",
+    "patient_name": "Nadia Saeed Abdallah",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "SOCIAL HISTORY",
+    "text": "[Patient: P006 - Nadia Saeed Abdallah | File: medical_history.txt | Section: SOCIAL HISTORY]\nSOCIAL HISTORY:\nRetired elementary school teacher (35 years). Widowed since 2020. Lives alone in a house in Luxor. Son lives 10 minutes away and visits daily. Active in her mosque community. Non-smoker. No alcohol. Enjoys tending her small garden, though son has noticed she sometimes over-waters or forgets to water plants entirely.",
+    "char_count": 426
+  },
+  {
+    "chunk_id": "P006_medical_history_functional_status_009",
+    "patient_id": "P006",
+    "patient_name": "Nadia Saeed Abdallah",
+    "source_file": "medical_history.txt",
+    "source_type": "medical_history",
+    "section": "FUNCTIONAL STATUS",
+    "text": "[Patient: P006 - Nadia Saeed Abdallah | File: medical_history.txt | Section: FUNCTIONAL STATUS]\nFUNCTIONAL STATUS:\nIndependent with basic and most instrumental ADLs. Uses a written daily schedule posted on refrigerator. Son calls her each morning to remind about medications. MMSE 24/30 at initial diagnosis (2024-09-15). No formal reassessment since then.",
+    "char_count": 356
+  },
+  {
+    "chunk_id": "P006_clinical_timeline_chronological_history_001",
+    "patient_id": "P006",
+    "patient_name": "Nadia Saeed Abdallah",
+    "source_file": "clinical_timeline.txt",
+    "source_type": "clinical_timeline",
+    "section": "CHRONOLOGICAL_HISTORY",
+    "text": "[Patient: P006 - Nadia Saeed Abdallah | File: clinical_timeline.txt | Section: CHRONOLOGICAL_HISTORY]\n2012-04-10  Diagnosed with hypertension. Started amlodipine 5 mg.\n2016-06-15  Dyslipidemia. Started rosuvastatin 10 mg.\n2018-03-01  Anxiety symptoms after retirement. Started escitalopram 5 mg.\n2020-08-20  Husband passed away. Increased anxiety, managed with continued SSRI.\n2021-01-15  Vitamin D deficiency. Started cholecalciferol 2000 IU.\n2023-06-01  Son notices mother occasionally repeating the same story in one conversation.\n2024-03-15  Son reports mother missed two appointments in one month.\n2024-09-15  Neuropsychological evaluation. MMSE 24/30. Diagnosed Alzheimer's, mild stage.\n2024-10-01  Discussion about starting donepezil \u2014 patient initially declined.\n2025-01-15  Brain MRI (T1): Early bilateral hippocampal atrophy. Mild periventricular white matter changes.\n2025-06-01  Follow-up. Patient agreed to start donepezil 5 mg.\n2026-05-20  Son reports two episodes of getting lost in familiar neighborhood.\n2026-08-20  Routine follow-up visit. Brain MRI (T1) performed for longitudinal comparison.",
+    "char_count": 1111
+  },
+  {
+    "chunk_id": "P006_medication_history_current_medications_001",
+    "patient_id": "P006",
+    "patient_name": "Nadia Saeed Abdallah",
+    "source_file": "medication_history.txt",
+    "source_type": "medication_history",
+    "section": "CURRENT_MEDICATIONS",
+    "text": "[Patient: P006 - Nadia Saeed Abdallah | File: medication_history.txt | Section: CURRENT_MEDICATIONS]\nCurrent Medications:\n1. Donepezil 5 mg PO daily \u2014 since 2025-06-01\n2. Amlodipine 5 mg PO daily \u2014 since 2012-04-10\n3. Rosuvastatin 10 mg PO daily \u2014 since 2016-06-15\n4. Cholecalciferol 2000 IU PO daily \u2014 since 2021-01-15\n5. Escitalopram 5 mg PO daily \u2014 since 2018-03-01\n\nNo memantine. No anticoagulation. No antiplatelet therapy.",
+    "char_count": 428
+  },
+  {
+    "chunk_id": "P006_alzheimer_assessment_cognitive_and_functional_scores_001",
+    "patient_id": "P006",
+    "patient_name": "Nadia Saeed Abdallah",
+    "source_file": "previous_alzheimer_assessment.txt",
+    "source_type": "alzheimer_assessment",
+    "section": "COGNITIVE_AND_FUNCTIONAL_SCORES",
+    "text": "[Patient: P006 - Nadia Saeed Abdallah | File: previous_alzheimer_assessment.txt | Section: COGNITIVE_AND_FUNCTIONAL_SCORES]\nAssessment Date: 2024-09-15 (Initial Diagnosis)\n\nMMSE Score: 24/30\n  Orientation: 8/10\n  Registration: 3/3\n  Attention/Calculation: 4/5\n  Recall: 2/3\n  Language: 6/8\n  Visuospatial: 1/1\n\nClock Drawing Test: Normal.\n\nFunctional Assessment (Katz ADL): 6/6 \u2014 independent.",
+    "char_count": 392
+  },
+  {
+    "chunk_id": "P006_alzheimer_assessment_clinical_impression_and_caregiver_report_002",
+    "patient_id": "P006",
+    "patient_name": "Nadia Saeed Abdallah",
+    "source_file": "previous_alzheimer_assessment.txt",
+    "source_type": "alzheimer_assessment",
+    "section": "CLINICAL_IMPRESSION_AND_CAREGIVER_REPORT",
+    "text": "[Patient: P006 - Nadia Saeed Abdallah | File: previous_alzheimer_assessment.txt | Section: CLINICAL_IMPRESSION_AND_CAREGIVER_REPORT]\nSYNTHETIC PREVIOUS ALZHEIMER ASSESSMENT \u2014 P006\n============================================================\n\nExaminer: Dr. Rania Fouad (Neurology)\n\nMontreal Cognitive Assessment (MoCA): 22/30\n  Trail Making: 1/1\n  Visuoconstructional: 3/4\n  Naming: 3/3\n  Attention: 5/6\n  Language: 2/3\n  Abstraction: 1/2\n  Delayed Recall: 2/5\n  Orientation: 5/6\n\nCaregiver Report:\nSon reports mother has been repeating stories and occasionally forgetting appointments over the past 6 months. She still maintains her home, prepares meals, and manages her garden. She declined starting medication at this time, preferring to \"keep her mind active\" with puzzles and social activities.\n\nImpression:\nMild Alzheimer's disease. Recommend starting cholinesterase inhibitor when patient is ready. Follow-up in 3 months. Brain MRI ordered for baseline structural assessment.\n\nFollow-up Note (2025-06-01):\nPatient agreed to start donepezil 5 mg daily. Tolerated well. Plan for titration at next visit if needed.",
+    "char_count": 1117
+  }
+]

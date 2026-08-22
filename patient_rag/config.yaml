@@ -1,0 +1,87 @@
+# ==============================================================================
+# 6-Patient RAG Configuration
+# ==============================================================================
+
+# Dataset Configuration
+dataset:
+  # Path to PATIENT_HISTORY relative to project root (or absolute)
+  raw_data_dir: "../PATIENT_HISTORY"
+  cohort_manifest: "../PATIENT_HISTORY/cohort_manifest.json"
+  patient_ids:
+    - "P001"
+    - "P002"
+    - "P003"
+    - "P004"
+    - "P005"
+    - "P006"
+  # Ingestion filters: include only clinical text and structured profiles
+  included_files:
+    - "medical_history.txt"
+    - "clinical_timeline.txt"
+    - "medication_history.txt"
+    - "previous_alzheimer_assessment.txt"
+    - "previous_stroke_history.txt"
+    - "previous_neurological_events.txt"
+    - "patient_profile.json"
+  excluded_dirs:
+    - "medical_documents"  # Duplicate of root text files
+    - "previous_imaging"   # Binary NIfTI data
+  excluded_files:
+    - "case_metadata.json" # Technical ML pipeline artifacts
+
+# Chunking Configuration
+chunking:
+  max_chunk_size: 800
+  chunk_overlap: 100
+  preserve_sections: true
+  include_patient_header: true
+
+# Embedding Model Configuration
+# Selected: sentence-transformers/all-MiniLM-L6-v2
+# Rationale: Compact 384-d dense embedding model optimized for semantic similarity
+# and clinical retrieval, offering fast inference and local execution.
+embedding:
+  model_name: "sentence-transformers/all-MiniLM-L6-v2"
+  dimension: 384
+  normalize_embeddings: true
+  batch_size: 32
+  device: "cuda"  # Auto-falls back to cpu if unavailable
+
+# Vector Store Configuration
+vectorstore:
+  persist_directory: "vectorstores/patient_rag"
+  collection_name: "patient_records"
+  distance_metric: "cosine"
+
+# Retrieval Configuration
+retrieval:
+  top_k: 4
+  min_similarity_threshold: 0.0
+
+# Generator Configuration (FLAN-T5-base)
+generator:
+  model_name: "google/flan-t5-base"
+  max_new_tokens: 256
+  temperature: 0.0
+  do_sample: false
+  device: "cuda"
+
+# Evaluation Configuration
+evaluation:
+  dataset_path: "evaluation_dataset/patient_questions.json"
+  metrics:
+    - "context_precision"
+    - "context_recall"
+    - "faithfulness"
+  relevance_threshold: 0.40
+  coverage_threshold: 0.45
+  faithfulness_threshold: 0.50
+
+# Output Paths
+paths:
+  processed_dir: "processed"
+  processed_chunks_file: "processed/processed_chunks.json"
+  results_dir: "results"
+  experiment_result_file: "results/experiment_result.json"
+  reports_dir: "reports"
+  final_report_file: "reports/final_evaluation_report.md"

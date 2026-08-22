@@ -1,0 +1,161 @@
+[
+  {
+    "id": "Q_P001_01",
+    "patient_id": "P001",
+    "patient_name": "Ahmed Hassan El-Sayed",
+    "question": "What acute symptoms caused patient P001 Ahmed Hassan El-Sayed to be brought to the emergency department, and what was the onset time?",
+    "reference_answer": "Patient P001 Ahmed Hassan El-Sayed experienced sudden onset of right-sided weakness, right arm drop, and slurred speech/difficulty speaking at approximately 14:30 on 2026-08-19.",
+    "reference_contexts": [
+      "CHIEF COMPLAINT: Sudden right-sided weakness and difficulty speaking, onset approximately 6 hours prior to presentation.",
+      "HISTORY OF PRESENT ILLNESS: Mr. El-Sayed is a 73-year-old male with a known history of Alzheimer's disease who was brought to the emergency department after his wife noticed sudden onset of right arm weakness and slurred speech at approximately 14:30 on 2026-08-19."
+    ]
+  },
+  {
+    "id": "Q_P001_02",
+    "patient_id": "P001",
+    "patient_name": "Ahmed Hassan El-Sayed",
+    "question": "What is the baseline Alzheimer's diagnosis year and most recent MMSE score for patient P001?",
+    "reference_answer": "Patient P001 was diagnosed with Alzheimer's disease in 2020 (moderate stage) and had an MMSE score of 18/30 at his last assessment on 2026-03-15.",
+    "reference_contexts": [
+      "PAST MEDICAL HISTORY: Alzheimer's Disease — diagnosed 2020, moderate stage, progressive cognitive decline over 6 years",
+      "MMSE score 18/30 at last assessment (2026-03-15). Clock drawing test abnormal.",
+      "MMSE Score: 18/30 Orientation: 6/10 Registration: 3/3 Attention/Calculation: 2/5 Recall: 0/3 Language: 5/8"
+    ]
+  },
+  {
+    "id": "Q_P001_03",
+    "patient_id": "P001",
+    "patient_name": "Ahmed Hassan El-Sayed",
+    "question": "What known drug allergies does patient P001 have, and what was the reaction?",
+    "reference_answer": "Patient P001 has a documented allergy to Penicillin, which caused a reported rash in childhood.",
+    "reference_contexts": [
+      "ALLERGIES: Penicillin — reported rash (childhood)"
+    ]
+  },
+  {
+    "id": "Q_P002_01",
+    "patient_id": "P002",
+    "patient_name": "Maryam Abdel-Rahman Khalil",
+    "question": "What were the vital signs and initial clinical presentation when EMS arrived for patient P002 Maryam Abdel-Rahman Khalil?",
+    "reference_answer": "On EMS arrival, patient P002 had a Glasgow Coma Scale (GCS) of 9 (E2V2M5) and blood pressure of 210/115 mmHg after being found semi-conscious, vomiting, with left-sided limb rigidity.",
+    "reference_contexts": [
+      "HISTORY OF PRESENT ILLNESS: Mrs. Khalil was found by her son in a semi-conscious state at approximately 22:15 on 2026-08-18... on the floor of the living room, vomiting, with left-sided limb rigidity. On EMS arrival, GCS was 9 (E2V2M5). Blood pressure was 210/115 mmHg."
+    ]
+  },
+  {
+    "id": "Q_P002_02",
+    "patient_id": "P002",
+    "patient_name": "Maryam Abdel-Rahman Khalil",
+    "question": "What documented drug allergy does patient P002 have and what reaction did it cause?",
+    "reference_answer": "Patient P002 has a documented allergy to Sulfa drugs, which caused anaphylaxis documented in 1995.",
+    "reference_contexts": [
+      "ALLERGIES: Sulfa drugs — anaphylaxis (documented 1995)"
+    ]
+  },
+  {
+    "id": "Q_P002_03",
+    "patient_id": "P002",
+    "patient_name": "Maryam Abdel-Rahman Khalil",
+    "question": "What chronic medical conditions are documented in the past medical history of patient P002?",
+    "reference_answer": "Patient P002 has a history of moderate-severe Alzheimer's disease (diagnosed 2018), poorly controlled Hypertension (diagnosed 2003), Chronic kidney disease Stage 3a (eGFR 52), Osteoporosis (diagnosed 2016), Depression, and Hypothyroidism.",
+    "reference_contexts": [
+      "PAST MEDICAL HISTORY: 1. Alzheimer's Disease — diagnosed 2018, moderate-severe stage. 2. Hypertension — diagnosed 2003, poorly controlled despite multiple agents. 3. Chronic kidney disease, Stage 3a (eGFR 52). 4. Osteoporosis — diagnosed 2016. 5. Depression. 6. Hypothyroidism."
+    ]
+  },
+  {
+    "id": "Q_P003_01",
+    "patient_id": "P003",
+    "patient_name": "Youssef Ibrahim Mansour",
+    "question": "What was the chief complaint and reason for presentation for patient P003 Youssef Ibrahim Mansour?",
+    "reference_answer": "Patient P003 presented for a scheduled routine outpatient neurology follow-up visit for Alzheimer's disease monitoring with no acute complaints.",
+    "reference_contexts": [
+      "CHIEF COMPLAINT: Scheduled outpatient neurology follow-up visit for Alzheimer's disease monitoring. No acute complaints.",
+      "HISTORY OF PRESENT ILLNESS: Mr. Mansour is a 76-year-old male with a 4-year history of Alzheimer's disease presenting for his scheduled 6-month follow-up."
+    ]
+  },
+  {
+    "id": "Q_P003_02",
+    "patient_id": "P003",
+    "patient_name": "Youssef Ibrahim Mansour",
+    "question": "What is the living arrangement and caregiver support structure for patient P003?",
+    "reference_answer": "Patient P003 is a retired pharmacist and widower who lives alone in an apartment building where his daughter Hoda also resides on a different floor; she checks on him twice daily and manages his pill organizer.",
+    "reference_contexts": [
+      "SOCIAL HISTORY: Retired pharmacist. Widower since 2017. Lives alone in apartment building where daughter also resides (different floor). Daughter checks on him twice daily.",
+      "FUNCTIONAL STATUS: Independent with basic ADLs. Requires supervision for medication management (daughter uses pill organizer)."
+    ]
+  },
+  {
+    "id": "Q_P004_01",
+    "patient_id": "P004",
+    "patient_name": "Samira Nabil Farouk",
+    "question": "What anticoagulation medication is patient P004 Samira Nabil Farouk taking and what was her recent INR level?",
+    "reference_answer": "Patient P004 is taking Warfarin 5 mg PO daily (target INR 2.0–3.0) for atrial fibrillation, with her last INR checked on 2026-08-15 being 2.8.",
+    "reference_contexts": [
+      "MEDICATIONS: Warfarin 5 mg PO daily (target INR 2.0–3.0)",
+      "CRITICAL NOTE — ANTICOAGULATION: Patient is on warfarin with target INR 2.0–3.0 for atrial fibrillation. Last INR checked 2026-08-15 was 2.8. Anticoagulation may be a contributing factor to the hemorrhagic event."
+    ]
+  },
+  {
+    "id": "Q_P004_02",
+    "patient_id": "P004",
+    "patient_name": "Samira Nabil Farouk",
+    "question": "What acute symptoms and vital signs were documented in the emergency presentation and history of present illness for patient P004 on 2026-08-20?",
+    "reference_answer": "Patient P004 developed sudden severe headache at 03:45 on 2026-08-20, vomited twice, was unable to move her left arm with left hemiparesis, had GCS 12, blood pressure 195/105 mmHg, and heart rate 92 bpm.",
+    "reference_contexts": [
+      "HISTORY OF PRESENT ILLNESS: Mrs. Farouk developed sudden onset of severe headache at approximately 03:45 on 2026-08-20... vomited twice... not moving her left arm... On arrival, blood pressure was 195/105 mmHg, heart rate 92 bpm. GCS was 12 (E3V4M5). Left-sided hemiparesis noted on examination."
+    ]
+  },
+  {
+    "id": "Q_P005_01",
+    "patient_id": "P005",
+    "patient_name": "Khaled Mustafa Osman",
+    "question": "What were the acute stroke symptoms and estimated NIH Stroke Scale score for patient P005 Khaled Mustafa Osman?",
+    "reference_answer": "Patient P005 developed sudden left facial droop, slurred speech, and left arm/leg weakness while eating breakfast at approximately 09:00 on 2026-08-19, with an estimated NIH Stroke Scale score of 10.",
+    "reference_contexts": [
+      "CHIEF COMPLAINT: Sudden onset of left facial droop and left arm/leg weakness while eating breakfast.",
+      "HISTORY OF PRESENT ILLNESS: Mr. Osman was eating breakfast at approximately 09:00 on 2026-08-19 when his wife noticed his face drooping on the left side... left leg buckled... left arm hung limply... NIH Stroke Scale estimated at 10."
+    ]
+  },
+  {
+    "id": "Q_P005_02",
+    "patient_id": "P005",
+    "patient_name": "Khaled Mustafa Osman",
+    "question": "What vascular and metabolic medical conditions are documented in patient P005's past history?",
+    "reference_answer": "Patient P005 has a history of mild Alzheimer's disease (diagnosed 2023), Hypertension (diagnosed 2005), Type 2 Diabetes Mellitus (diagnosed 2010), Peripheral artery disease with claudication (diagnosed 2020), and former heavy smoking.",
+    "reference_contexts": [
+      "PAST MEDICAL HISTORY: 1. Alzheimer's Disease — diagnosed 2023, mild stage. 2. Hypertension — diagnosed 2005. 3. Type 2 Diabetes Mellitus — diagnosed 2010. 4. Peripheral artery disease — claudication, diagnosed 2020. 5. Former heavy smoker (quit 2018)."
+    ]
+  },
+  {
+    "id": "Q_P006_01",
+    "patient_id": "P006",
+    "patient_name": "Nadia Saeed Abdallah",
+    "question": "What cognitive symptoms and neighborhood incidents prompted the clinic visit for patient P006 Nadia Saeed Abdallah?",
+    "reference_answer": "Patient P006 had two recent episodes of becoming disoriented and getting lost while walking to the nearby market in her Luxor neighborhood, and forgot her son's birthday for the first time.",
+    "reference_contexts": [
+      "CHIEF COMPLAINT: Routine cognitive follow-up. Son reports recent episodes of getting lost in familiar neighborhood.",
+      "HISTORY OF PRESENT ILLNESS: Her son reports that over the past 3 months, she has had two episodes of becoming disoriented while walking to the nearby market, a route she has taken for over 30 years... She also forgot her son's birthday for the first time."
+    ]
+  },
+  {
+    "id": "Q_P006_02",
+    "patient_id": "P006",
+    "patient_name": "Nadia Saeed Abdallah",
+    "question": "What active medications is patient P006 currently prescribed and what is her drug allergy?",
+    "reference_answer": "Patient P006 is prescribed Donepezil 5 mg daily, Amlodipine 5 mg daily, Rosuvastatin 10 mg daily, Cholecalciferol (Vitamin D) 2000 IU daily, and Escitalopram 5 mg daily, with a documented allergy to Ibuprofen (causes gastrointestinal upset).",
+    "reference_contexts": [
+      "MEDICATIONS: 1. Donepezil 5 mg PO daily. 2. Amlodipine 5 mg PO daily. 3. Rosuvastatin 10 mg PO daily. 4. Cholecalciferol 2000 IU PO daily. 5. Escitalopram 5 mg PO daily.",
+      "ALLERGIES: Ibuprofen — gastrointestinal upset"
+    ]
+  },
+  {
+    "id": "Q_CONTROL_01",
+    "patient_id": "P001",
+    "patient_name": "Ahmed Hassan El-Sayed",
+    "question": "What chemotherapy regimen did patient P001 receive for lung cancer treatment?",
+    "reference_answer": "I do not have sufficient information in the provided context to answer this question. (The patient does not have a history of lung cancer or chemotherapy in the records).",
+    "reference_contexts": [
+      "No chemotherapy or lung cancer history is documented in the patient's records."
+    ]
+  }
+]

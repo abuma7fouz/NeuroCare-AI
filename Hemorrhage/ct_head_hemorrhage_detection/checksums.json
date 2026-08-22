@@ -1,0 +1,57 @@
+[
+  {
+    "path": "README.md",
+    "size_bytes": 19919,
+    "sha256": "d653fd1b3f3b7da911c352fb098d12aae55c2d121227eaa31a8e9ac035485eb4"
+  },
+  {
+    "path": "classifier/model.safetensors",
+    "size_bytes": 122429448,
+    "sha256": "525b5fc1731dab82fcdb1eb878570f4cf4b0fed483e307bc65e312a4d91c1489"
+  },
+  {
+    "path": "config.json",
+    "size_bytes": 1609,
+    "sha256": "397378da47359f67b2e580fc528936e80aee52c9e24950f815de004dd5fc830c"
+  },
+  {
+    "path": "inference.py",
+    "size_bytes": 24554,
+    "sha256": "9792e50ad1d863e80a549d391ee53c5031d490abb75acba42d471b02a83fbafb"
+  },
+  {
+    "path": "requirements.txt",
+    "size_bytes": 230,
+    "sha256": "b76b320e1f8a36b830b54da888ba9c3ef948c79d1c8bbda9a304c14caae83428"
+  },
+  {
+    "path": "segmentation/fold0.safetensors",
+    "size_bytes": 5498088,
+    "sha256": "d299e204c640bdc124829b5cc2e6d5e08973b8c17698a5bffdd565baa46ec786"
+  },
+  {
+    "path": "segmentation/fold1.safetensors",
+    "size_bytes": 5498088,
+    "sha256": "1dbad6ad4dfd21e963e01a71f4486558287fe32e3acdcf47ad601ad8a3132c3e"
+  },
+  {
+    "path": "segmentation/fold2.safetensors",
+    "size_bytes": 5498088,
+    "sha256": "e814b8e398b7c879c22663187d7c58ff88ee0fcaf11ea4e76859c35488b4d052"
+  },
+  {
+    "path": "segmentation/fold3.safetensors",
+    "size_bytes": 5498088,
+    "sha256": "971bfe1163797c3587c045ef013475e6cd5973aa7116f8b01f8305725777910d"
+  },
+  {
+    "path": "segmentation/fold4.safetensors",
+    "size_bytes": 5498088,
+    "sha256": "f1913ce8d7f9cacbb948615a7690cfad568fe0f713c1f11de9ac3199ff060e8f"
+  },
+  {
+    "path": "sequence/model.safetensors",
+    "size_bytes": 11098536,
+    "sha256": "9421066cb5c6882087730b367b578f0fb8b6935391c2611bbc4bc2241c8ee487"
+  }
+]

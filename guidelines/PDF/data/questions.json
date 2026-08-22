@@ -1,0 +1,110 @@
+[
+  {
+    "id": "q_pdf_01",
+    "pipeline": "pdf",
+    "question": "What is the recommended dose and administration method for tenecteplase in acute ischemic stroke within 4.5 hours of symptom onset?",
+    "reference_answer": "Tenecteplase is recommended at a dose of 0.25 mg/kg body weight administered as a single IV push, up to a maximum dose of 25 mg.",
+    "reference_contexts": [
+      "In adult patients with AIS presenting within 4.5 hours of symptom onset (or last known well) and eligible for IVT, either tenecteplase or alteplase is recommended to improve functional outcomes. Tenecteplase: 0.25 mg/kg body weight IV push (maximum 25 mg)."
+    ],
+    "source_document": "prabhakaran_et_al_2026_2026_guideline_for_the_early_management_o.pdf",
+    "topic": "thrombolysis_dosing"
+  },
+  {
+    "id": "q_pdf_02",
+    "pipeline": "pdf",
+    "question": "Is routine MRI screening for cerebral microbleeds required before administering IV thrombolysis in standard-window acute ischemic stroke?",
+    "reference_answer": "No, routine MRI to screen for cerebral microbleeds before deciding on IV thrombolysis is explicitly not required, and non-contrast CT alone is sufficient to exclude intracranial hemorrhage.",
+    "reference_contexts": [
+      "Non-contrast CT (NCCT) alone is sufficient to exclude intracranial hemorrhage and to proceed with standard-window IV thrombolysis (IVT).",
+      "routine MRI to screen for cerebral microbleeds before deciding on IVT is explicitly not required."
+    ],
+    "source_document": "prabhakaran_et_al_2026_2026_guideline_for_the_early_management_o.pdf",
+    "topic": "neuroimaging_requirements"
+  },
+  {
+    "id": "q_pdf_03",
+    "pipeline": "pdf",
+    "question": "Under what imaging conditions is extended time window IV thrombolysis (4.5 to 9 hours or wake-up stroke) recommended?",
+    "reference_answer": "Extended window IV thrombolysis (4.5 to 9 hours from last known well or wake-up stroke within 9 hours of midpoint of sleep) is recommended in patients who demonstrate salvageable ischemic penumbra on automated CT/MR perfusion imaging or MRI DWI-FLAIR mismatch.",
+    "reference_contexts": [
+      "In patients with AIS who have salvageable ischemic penumbra on automated perfusion imaging, and who either (a) wake with stroke symptoms within 9 hours from the midpoint of sleep, or (b) present 4.5\u20139 hours from last known well, IV thrombolysis may be reasonable to improve functional outcomes.",
+      "MRI DWI-FLAIR mismatch imaging can also be used to determine extended-window IVT eligibility in patients who wake with symptoms or have unknown time of onset beyond 4.5 hours."
+    ],
+    "source_document": "prabhakaran_et_al_2026_2026_guideline_for_the_early_management_o.pdf",
+    "topic": "extended_window_thrombolysis"
+  },
+  {
+    "id": "q_pdf_04",
+    "pipeline": "pdf",
+    "question": "What is the cerebral microbleed burden threshold where IV thrombolysis is permitted versus where hemorrhagic risk becomes concerning?",
+    "reference_answer": "IV thrombolysis can still be administered if cerebral microbleed (CMB) burden is less than 10 or unknown. The risk of symptomatic hemorrhage becomes meaningfully elevated specifically when there is a high CMB burden (>10 microbleeds) with a lobar-predominant distribution.",
+    "reference_contexts": [
+      "If cerebral microbleed (CMB) burden is less than 10, or unknown (i.e., not yet imaged with a microbleed-sensitive sequence), IVT can still be administered.",
+      "The clinical concern rises specifically for high CMB burden (>10), particularly with a lobar-predominant distribution consistent with probable CAA per Boston criteria."
+    ],
+    "source_document": "prabhakaran_et_al_2026_2026_guideline_for_the_early_management_o.pdf",
+    "topic": "microbleed_thresholds"
+  },
+  {
+    "id": "q_pdf_05",
+    "pipeline": "pdf",
+    "question": "Is single or dual antiplatelet therapy considered a contraindication to IV thrombolysis in acute ischemic stroke?",
+    "reference_answer": "No, IV thrombolysis is not contraindicated in patients taking single or dual antiplatelet therapy, as dual antiplatelet therapy is associated with only a modest increase in symptomatic ICH risk without significantly worsening overall outcomes.",
+    "reference_contexts": [
+      "IVT is not contraindicated in patients on single or dual antiplatelet therapy. (AHA/ASA 2026, COR 1 / LOE B-NR)",
+      "Dual antiplatelet therapy is associated with only a modest increase in symptomatic ICH risk and does not significantly worsen overall outcome."
+    ],
+    "source_document": "prabhakaran_et_al_2026_2026_guideline_for_the_early_management_o.pdf",
+    "topic": "antiplatelet_contraindications"
+  },
+  {
+    "id": "q_pdf_06",
+    "pipeline": "pdf",
+    "question": "How do arteriolosclerosis and cerebral amyloid angiopathy (CAA) differ in their anatomical distribution and underlying risk factors?",
+    "reference_answer": "Arteriolosclerosis affects small penetrating arterioles in deep brain territories (basal ganglia, thalamus, brainstem) driven primarily by hypertension, diabetes, and aging. Cerebral amyloid angiopathy (CAA) results from beta-amyloid deposition in arterioles and capillaries of lobar territories (leptomeninges and cortex) driven by aging and APOE epsilon 2/epsilon 4 genotypes.",
+    "reference_contexts": [
+      "Arteriolosclerosis (also called lipohyalinosis) thickens the walls of small penetrating arterioles that supply deep brain territories \u2014 the basal ganglia, thalamus, brainstem, and deep cerebellar nuclei. Its main risk drivers are hypertension, diabetes, and age.",
+      "Cerebral amyloid angiopathy (CAA) results from beta-amyloid deposition in the walls of small arterioles and capillaries of the leptomeninges, cerebral cortex, and cerebellar hemispheres \u2014 collectively the lobar territories. Its main risk drivers are age and the APOE \u03b52/\u03b54 genotypes."
+    ],
+    "source_document": "greenberg_et_al_2022_2022_guideline_for_the_management_of_patien.pdf",
+    "topic": "small_vessel_pathophysiology"
+  },
+  {
+    "id": "q_pdf_07",
+    "pipeline": "pdf",
+    "question": "What are the comparative annual recurrence rates of intracerebral hemorrhage between CAA-related ICH and non-CAA-related ICH?",
+    "reference_answer": "CAA-related ICH has a pooled recurrent ICH rate of approximately 7.39% per year, whereas non-CAA-related ICH has a recurrent ICH rate of approximately 1.11% per year (roughly a seven-fold difference).",
+    "reference_contexts": [
+      "CAA-related ICH (per Boston criteria): pooled recurrent ICH rate of approximately 7.39% per year.",
+      "Non-CAA-related ICH: pooled recurrent ICH rate of approximately 1.11% per year.",
+      "This roughly seven-fold difference is the central clinical justification for treating CAA-flagged patients as a materially higher hemorrhage-risk group."
+    ],
+    "source_document": "greenberg_et_al_2022_2022_guideline_for_the_management_of_patien.pdf",
+    "topic": "ich_recurrence_risk"
+  },
+  {
+    "id": "q_pdf_08",
+    "pipeline": "pdf",
+    "question": "Which MRI sequences are specifically recommended to detect chronic blood breakdown products, microbleeds, and cortical superficial siderosis in CAA workup?",
+    "reference_answer": "Blood-sensitive T2*-weighted sequences and susceptibility-weighted imaging (SWI / susceptibility-weighted angiography) are recommended to detect cerebral microbleeds and cortical superficial siderosis, along with contrast-enhanced T1 MRI to exclude underlying neoplasms.",
+    "reference_contexts": [
+      "Blood-sensitive T2*-weighted sequences should be included in the MRI protocol specifically to detect brain microbleeds or cortical superficial siderosis, since these findings inform both the classification of the underlying vessel disease and prognostication of future ICH risk.",
+      "Some three-dimensional susceptibility-sensitive sequences (susceptibility-weighted imaging / susceptibility-weighted angiography, i.e. SWI) are particularly sensitive to these chronic hemorrhagic lesions."
+    ],
+    "source_document": "greenberg_et_al_2022_2022_guideline_for_the_management_of_patien.pdf",
+    "topic": "neuroimaging_mri_sequences"
+  },
+  {
+    "id": "q_pdf_09",
+    "pipeline": "pdf",
+    "question": "What is the recommended reversal strategy for dabigatran-associated intracerebral hemorrhage?",
+    "reference_answer": "For dabigatran-associated ICH, idarucizumab (5 g IV) is the recommended specific reversal agent; if idarucizumab is unavailable, prothrombin complex concentrate (PCC) is reasonable.",
+    "reference_contexts": [
+      "In patients with spontaneous ICH associated with dabigatran, idarucizumab is recommended for immediate anticoagulation reversal.",
+      "For patients with direct oral anticoagulant-associated ICH, specific reversal agents (idarucizumab for dabigatran, andexanet alfa for factor Xa inhibitors) or 4-factor prothrombin complex concentrate (PCC) should be administered."
+    ],
+    "source_document": "greenberg_et_al_2022_2022_guideline_for_the_management_of_patien.pdf",
+    "topic": "anticoagulation_reversal"
+  }
+]

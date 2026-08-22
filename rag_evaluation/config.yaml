@@ -1,0 +1,72 @@
+# RAG Evaluation & Embedding Configuration
+
+data:
+  pdf_dir: "../data"
+  pdf_files:
+    - "greenberg_et_al_2022_2022_guideline_for_the_management_of_patien.pdf"
+    - "prabhakaran_et_al_2026_2026_guideline_for_the_early_management_o.pdf"
+  markdown_file: "../data/combined_stroke_guidelines_extract.md"
+
+chunking:
+  chunk_size_tokens: 512
+  chunk_overlap_tokens: 64
+  min_chunk_size_tokens: 50
+  token_estimation_char_ratio: 4.0
+
+embedding_models:
+  minilm:
+    name: "sentence-transformers/all-MiniLM-L6-v2"
+    display_name: "MiniLM-L6-v2"
+    dimension: 384
+    batch_size: 32
+    max_seq_length: 512
+    device: "cuda"
+    query_prefix: ""
+    passage_prefix: ""
+  
+  multilingual_e5:
+    name: "intfloat/multilingual-e5-large"
+    display_name: "multilingual-e5-large"
+    dimension: 1024
+    batch_size: 16
+    max_seq_length: 512
+    device: "cuda"
+    query_prefix: "query: "
+    passage_prefix: "passage: "
+
+  bge_m3:
+    name: "BAAI/bge-m3"
+    display_name: "bge-m3"
+    dimension: 1024
+    batch_size: 16
+    max_seq_length: 8192
+    device: "cuda"
+    query_prefix: ""
+    passage_prefix: ""
+
+vectorstore:
+  base_dir: "./vectorstores"
+  collection_prefix: "rag"
+
+retrieval:
+  top_k: 5
+  similarity_metric: "cosine"
+
+generation:
+  model_name: "google/flan-t5-base"
+  max_new_tokens: 256
+  temperature: 0.0
+  device: "cuda"
+
+evaluation:
+  dataset_path: "./evaluation_dataset/questions.json"
+  results_dir: "./results"
+  reports_dir: "./reports"
+  metrics:
+    - "context_precision"
+    - "context_recall"
+    - "faithfulness"
+
+environment:
+  hf_home: "D:/hf_cache"
+  kmp_duplicate_lib_ok: "TRUE"

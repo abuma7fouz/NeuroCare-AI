@@ -1,0 +1,840 @@
+{
+  "patient_id": "092",
+  "num_slices": 31,
+  "threshold_applied": 0.5,
+  "patient_level_summary": {
+    "patient_any_hemorrhage_probability": 0.9978,
+    "calculation_method": "max(SequenceModel_Series_Any=0.9978, Max_Slice_Any=0.9937)",
+    "is_positive_predicted": true,
+    "is_positive_ground_truth": true,
+    "dominant_predicted_subtype": "Intraparenchymal",
+    "most_suspicious_slice": 22,
+    "most_suspicious_confidence": 0.9937,
+    "predicted_positive_slices": 12,
+    "ground_truth_positive_slices": 11,
+    "series_probabilities": {
+      "Epidural": 0.0039,
+      "Intraparenchymal": 0.9843,
+      "Intraventricular": 0.7625,
+      "Subarachnoid": 0.7187,
+      "Subdural": 0.1852,
+      "Any Hemorrhage": 0.9978
+    },
+    "max_probabilities_per_subtype": {
+      "Epidural": 0.0034,
+      "Intraparenchymal": 0.9788,
+      "Intraventricular": 0.6564,
+      "Subarachnoid": 0.5214,
+      "Subdural": 0.1258,
+      "Any Hemorrhage": 0.9937
+    }
+  },
+  "demo_metrics": {
+    "TP": 11,
+    "FP": 1,
+    "FN": 0,
+    "TN": 19,
+    "accuracy": 0.9677,
+    "precision": 0.9167,
+    "recall": 1.0,
+    "f1": 0.9565,
+    "total_samples": 31,
+    "disclaimer": "Demo / dataset-level evaluation only"
+  },
+  "predictions": [
+    {
+      "patient_id": "092",
+      "slice_number": 1,
+      "predictions": {
+        "Epidural": 0.0003791811759583652,
+        "Intraparenchymal": 0.00037712938501499593,
+        "Intraventricular": 0.0002296673774253577,
+        "Subarachnoid": 0.0004938223864883184,
+        "Subdural": 0.0007927207625471056,
+        "Any Hemorrhage": 0.0014148677000775933
+      },
+      "predicted_labels": [],
+      "confidence": 0.0014,
+      "is_positive_predicted": false,
+      "threshold_applied": 0.5,
+      "ground_truth": {
+        "Epidural": 0,
+        "Intraparenchymal": 0,
+        "Intraventricular": 0,
+        "Subarachnoid": 0,
+        "Subdural": 0,
+        "Any Hemorrhage": 0
+      }
+    },
+    {
+      "patient_id": "092",
+      "slice_number": 2,
+      "predictions": {
+        "Epidural": 0.00023581206914968789,
+        "Intraparenchymal": 0.0002496035012882203,
+        "Intraventricular": 0.000124944795970805,
+        "Subarachnoid": 0.00030684159719385207,
+        "Subdural": 0.0004445716622285545,
+        "Any Hemorrhage": 0.0006796365487389266
+      },
+      "predicted_labels": [],
+      "confidence": 0.0007,
+      "is_positive_predicted": false,
+      "threshold_applied": 0.5,
+      "ground_truth": {
+        "Epidural": 0,
+        "Intraparenchymal": 0,
+        "Intraventricular": 0,
+        "Subarachnoid": 0,
+        "Subdural": 0,
+        "Any Hemorrhage": 0
+      }
+    },
+    {
+      "patient_id": "092",
+      "slice_number": 3,
+      "predictions": {
+        "Epidural": 0.00022543265367858112,
+        "Intraparenchymal": 0.00022990137222222984,
+        "Intraventricular": 0.00011189501674380153,
+        "Subarachnoid": 0.0003059529990423471,
+        "Subdural": 0.0004105259431526065,
+        "Any Hemorrhage": 0.0006550951511599123
+      },
+      "predicted_labels": [],
+      "confidence": 0.0007,
+      "is_positive_predicted": false,
+      "threshold_applied": 0.5,
+      "ground_truth": {
+        "Epidural": 0,
+        "Intraparenchymal": 0,
+        "Intraventricular": 0,
+        "Subarachnoid": 0,
+        "Subdural": 0,
+        "Any Hemorrhage": 0
+      }
+    },
+    {
+      "patient_id": "092",
+      "slice_number": 4,
+      "predictions": {
+        "Epidural": 0.00023662442981731147,
+        "Intraparenchymal": 0.0002729169500526041,
+        "Intraventricular": 0.00010668767208699137,
+        "Subarachnoid": 0.00031715299701318145,
+        "Subdural": 0.0005171218072064221,
+        "Any Hemorrhage": 0.0007442824426107109
+      },
+      "predicted_labels": [],
+      "confidence": 0.0007,
+      "is_positive_predicted": false,
+      "threshold_applied": 0.5,
+      "ground_truth": {
+        "Epidural": 0,
+        "Intraparenchymal": 0,
+        "Intraventricular": 0,
+        "Subarachnoid": 0,
+        "Subdural": 0,
+        "Any Hemorrhage": 0
+      }
+    },
+    {
+      "patient_id": "092",
+      "slice_number": 5,
+      "predictions": {
+        "Epidural": 0.00024088163627311587,
+        "Intraparenchymal": 0.0002882621483877301,
+        "Intraventricular": 0.00010925584501819685,
+        "Subarachnoid": 0.0003325415018480271,
+        "Subdural": 0.0005130947683937848,
+        "Any Hemorrhage": 0.0008120299316942692
+      },
+      "predicted_labels": [],
+      "confidence": 0.0008,
+      "is_positive_predicted": false,
+      "threshold_applied": 0.5,
+      "ground_truth": {
+        "Epidural": 0,
+        "Intraparenchymal": 0,
+        "Intraventricular": 0,
+        "Subarachnoid": 0,
+        "Subdural": 0,
+        "Any Hemorrhage": 0
+      }
+    },
+    {
+      "patient_id": "092",
+      "slice_number": 6,
+      "predictions": {
+        "Epidural": 0.0002256580482935533,
+        "Intraparenchymal": 0.0004520044312812388,
+        "Intraventricular": 0.00014951614139135927,
+        "Subarachnoid": 0.0006105009815655649,
+        "Subdural": 0.0005141047295182943,
+        "Any Hemorrhage": 0.0009338043164461851
+      },
+      "predicted_labels": [],
+      "confidence": 0.0009,
+      "is_positive_predicted": false,
+      "threshold_applied": 0.5,
+      "ground_truth": {
+        "Epidural": 0,
+        "Intraparenchymal": 0,
+        "Intraventricular": 0,
+        "Subarachnoid": 0,
+        "Subdural": 0,
+        "Any Hemorrhage": 0
+      }
+    },
+    {
+      "patient_id": "092",
+      "slice_number": 7,
+      "predictions": {
+        "Epidural": 0.00024077645502984524,
+        "Intraparenchymal": 0.0005205051274970174,
+        "Intraventricular": 0.00026031769812107086,
+        "Subarachnoid": 0.0006714534247294068,
+        "Subdural": 0.0005589573411270976,
+        "Any Hemorrhage": 0.0010948855197057128
+      },
+      "predicted_labels": [],
+      "confidence": 0.0011,
+      "is_positive_predicted": false,
+      "threshold_applied": 0.5,
+      "ground_truth": {
+        "Epidural": 0,
+        "Intraparenchymal": 0,
+        "Intraventricular": 0,
+        "Subarachnoid": 0,
+        "Subdural": 0,
+        "Any Hemorrhage": 0
+      }
+    },
+    {
+      "patient_id": "092",
+      "slice_number": 8,
+      "predictions": {
+        "Epidural": 0.00025088185793720186,
+        "Intraparenchymal": 0.00043560212361626327,
+        "Intraventricular": 0.0001666321186348796,
+        "Subarachnoid": 0.0004909212584607303,
+        "Subdural": 0.0008289645193144679,
+        "Any Hemorrhage": 0.0014799836790189147
+      },
+      "predicted_labels": [],
+      "confidence": 0.0015,
+      "is_positive_predicted": false,
+      "threshold_applied": 0.5,
+      "ground_truth": {
+        "Epidural": 0,
+        "Intraparenchymal": 0,
+        "Intraventricular": 0,
+        "Subarachnoid": 0,
+        "Subdural": 0,
+        "Any Hemorrhage": 0
+      }
+    },
+    {
+      "patient_id": "092",
+      "slice_number": 9,
+      "predictions": {
+        "Epidural": 0.0003763950662687421,
+        "Intraparenchymal": 0.0006237190682440996,
+        "Intraventricular": 0.00016563855751883239,
+        "Subarachnoid": 0.001235620817169547,
+        "Subdural": 0.0014783527003601193,
+        "Any Hemorrhage": 0.002986025530844927
+      },
+      "predicted_labels": [],
+      "confidence": 0.003,
+      "is_positive_predicted": false,
+      "threshold_applied": 0.5,
+      "ground_truth": {
+        "Epidural": 0,
+        "Intraparenchymal": 0,
+        "Intraventricular": 0,
+        "Subarachnoid": 0,
+        "Subdural": 0,
+        "Any Hemorrhage": 0
+      }
+    },
+    {
+      "patient_id": "092",
+      "slice_number": 10,
+      "predictions": {
+        "Epidural": 0.000974540482275188,
+        "Intraparenchymal": 0.002696319716051221,
+        "Intraventricular": 0.00028436255524866283,
+        "Subarachnoid": 0.012077981606125832,
+        "Subdural": 0.014386771246790886,
+        "Any Hemorrhage": 0.02563028410077095
+      },
+      "predicted_labels": [],
+      "confidence": 0.0256,
+      "is_positive_predicted": false,
+      "threshold_applied": 0.5,
+      "ground_truth": {
+        "Epidural": 0,
+        "Intraparenchymal": 0,
+        "Intraventricular": 0,
+        "Subarachnoid": 0,
+        "Subdural": 0,
+        "Any Hemorrhage": 0
+      }
+    },
+    {
+      "patient_id": "092",
+      "slice_number": 11,
+      "predictions": {
+        "Epidural": 0.0007878366741351783,
+        "Intraparenchymal": 0.0021586643997579813,
+        "Intraventricular": 0.00043260754318907857,
+        "Subarachnoid": 0.003686630167067051,
+        "Subdural": 0.01455867663025856,
+        "Any Hemorrhage": 0.0176285021007061
+      },
+      "predicted_labels": [],
+      "confidence": 0.0176,
+      "is_positive_predicted": false,
+      "threshold_applied": 0.5,
+      "ground_truth": {
+        "Epidural": 0,
+        "Intraparenchymal": 0,
+        "Intraventricular": 0,
+        "Subarachnoid": 0,
+        "Subdural": 0,
+        "Any Hemorrhage": 0
+      }
+    },
+    {
+      "patient_id": "092",
+      "slice_number": 12,
+      "predictions": {
+        "Epidural": 0.0006340632098726928,
+        "Intraparenchymal": 0.0023696045391261578,
+        "Intraventricular": 0.00032504761475138366,
+        "Subarachnoid": 0.004772474057972431,
+        "Subdural": 0.011181551963090897,
+        "Any Hemorrhage": 0.016941742971539497
+      },
+      "predicted_labels": [],
+      "confidence": 0.0169,
+      "is_positive_predicted": false,
+      "threshold_applied": 0.5,
+      "ground_truth": {
+        "Epidural": 0,
+        "Intraparenchymal": 0,
+        "Intraventricular": 0,
+        "Subarachnoid": 0,
+        "Subdural": 0,
+        "Any Hemorrhage": 0
+      }
+    },
+    {
+      "patient_id": "092",
+      "slice_number": 13,
+      "predictions": {
+        "Epidural": 0.00035676461993716657,
+        "Intraparenchymal": 0.004252171143889427,
+        "Intraventricular": 0.0006063230102881789,
+        "Subarachnoid": 0.004764759447425604,
+        "Subdural": 0.00399955827742815,
+        "Any Hemorrhage": 0.016130313277244568
+      },
+      "predicted_labels": [],
+      "confidence": 0.0161,
+      "is_positive_predicted": false,
+      "threshold_applied": 0.5,
+      "ground_truth": {
+        "Epidural": 0,
+        "Intraparenchymal": 0,
+        "Intraventricular": 0,
+        "Subarachnoid": 0,
+        "Subdural": 0,
+        "Any Hemorrhage": 0
+      }
+    },
+    {
+      "patient_id": "092",
+      "slice_number": 14,
+      "predictions": {
+        "Epidural": 0.0005641604657284915,
+        "Intraparenchymal": 0.247070774435997,
+        "Intraventricular": 0.0017082024132832885,
+        "Subarachnoid": 0.017463188618421555,
+        "Subdural": 0.01002616249024868,
+        "Any Hemorrhage": 0.3098655343055725
+      },
+      "predicted_labels": [],
+      "confidence": 0.3099,
+      "is_positive_predicted": false,
+      "threshold_applied": 0.5,
+      "ground_truth": {
+        "Epidural": 0,
+        "Intraparenchymal": 0,
+        "Intraventricular": 0,
+        "Subarachnoid": 0,
+        "Subdural": 0,
+        "Any Hemorrhage": 0
+      }
+    },
+    {
+      "patient_id": "092",
+      "slice_number": 15,
+      "predictions": {
+        "Epidural": 0.003005201695486903,
+        "Intraparenchymal": 0.9601719975471497,
+        "Intraventricular": 0.005513388197869062,
+        "Subarachnoid": 0.11575756222009659,
+        "Subdural": 0.07829234004020691,
+        "Any Hemorrhage": 0.9812278151512146
+      },
+      "predicted_labels": [
+        "Intraparenchymal",
+        "Any Hemorrhage"
+      ],
+      "confidence": 0.9812,
+      "is_positive_predicted": true,
+      "threshold_applied": 0.5,
+      "ground_truth": {
+        "Epidural": 1,
+        "Intraparenchymal": 1,
+        "Intraventricular": 0,
+        "Subarachnoid": 0,
+        "Subdural": 0,
+        "Any Hemorrhage": 1
+      },
+      "ground_truth_mask_path": "D:\\Assignments\\visoin_Elmolok\\Hemorrhage\\CT_ICH_SELECTED\\Patient_092\\masks\\15_HGE_Seg.jpg"
+    },
+    {
+      "patient_id": "092",
+      "slice_number": 16,
+      "predictions": {
+        "Epidural": 0.0016594494227319956,
+        "Intraparenchymal": 0.9324971437454224,
+        "Intraventricular": 0.0055833240039646626,
+        "Subarachnoid": 0.17951034009456635,
+        "Subdural": 0.06329623609781265,
+        "Any Hemorrhage": 0.9792561531066895
+      },
+      "predicted_labels": [
+        "Intraparenchymal",
+        "Any Hemorrhage"
+      ],
+      "confidence": 0.9793,
+      "is_positive_predicted": true,
+      "threshold_applied": 0.5,
+      "ground_truth": {
+        "Epidural": 0,
+        "Intraparenchymal": 1,
+        "Intraventricular": 0,
+        "Subarachnoid": 0,
+        "Subdural": 0,
+        "Any Hemorrhage": 1
+      },
+      "ground_truth_mask_path": "D:\\Assignments\\visoin_Elmolok\\Hemorrhage\\CT_ICH_SELECTED\\Patient_092\\masks\\16_HGE_Seg.jpg"
+    },
+    {
+      "patient_id": "092",
+      "slice_number": 17,
+      "predictions": {
+        "Epidural": 0.00031422398751601577,
+        "Intraparenchymal": 0.0666549876332283,
+        "Intraventricular": 0.005311146844178438,
+        "Subarachnoid": 0.15899193286895752,
+        "Subdural": 0.016613740473985672,
+        "Any Hemorrhage": 0.3852689564228058
+      },
+      "predicted_labels": [],
+      "confidence": 0.3853,
+      "is_positive_predicted": false,
+      "threshold_applied": 0.5,
+      "ground_truth": {
+        "Epidural": 0,
+        "Intraparenchymal": 0,
+        "Intraventricular": 0,
+        "Subarachnoid": 0,
+        "Subdural": 0,
+        "Any Hemorrhage": 0
+      }
+    },
+    {
+      "patient_id": "092",
+      "slice_number": 18,
+      "predictions": {
+        "Epidural": 0.0016014445573091507,
+        "Intraparenchymal": 0.749262273311615,
+        "Intraventricular": 0.5250900983810425,
+        "Subarachnoid": 0.5214372873306274,
+        "Subdural": 0.12580238282680511,
+        "Any Hemorrhage": 0.9869410395622253
+      },
+      "predicted_labels": [
+        "Intraparenchymal",
+        "Intraventricular",
+        "Subarachnoid",
+        "Any Hemorrhage"
+      ],
+      "confidence": 0.9869,
+      "is_positive_predicted": true,
+      "threshold_applied": 0.5,
+      "ground_truth": {
+        "Epidural": 0,
+        "Intraparenchymal": 0,
+        "Intraventricular": 0,
+        "Subarachnoid": 0,
+        "Subdural": 0,
+        "Any Hemorrhage": 0
+      }
+    },
+    {
+      "patient_id": "092",
+      "slice_number": 19,
+      "predictions": {
+        "Epidural": 0.0013426968362182379,
+        "Intraparenchymal": 0.6450343728065491,
+        "Intraventricular": 0.6563829183578491,
+        "Subarachnoid": 0.47048085927963257,
+        "Subdural": 0.10245697945356369,
+        "Any Hemorrhage": 0.9842327833175659
+      },
+      "predicted_labels": [
+        "Intraparenchymal",
+        "Intraventricular",
+        "Any Hemorrhage"
+      ],
+      "confidence": 0.9842,
+      "is_positive_predicted": true,
+      "threshold_applied": 0.5,
+      "ground_truth": {
+        "Epidural": 1,
+        "Intraparenchymal": 0,
+        "Intraventricular": 0,
+        "Subarachnoid": 1,
+        "Subdural": 0,
+        "Any Hemorrhage": 1
+      },
+      "ground_truth_mask_path": "D:\\Assignments\\visoin_Elmolok\\Hemorrhage\\CT_ICH_SELECTED\\Patient_092\\masks\\19_HGE_Seg.jpg"
+    },
+    {
+      "patient_id": "092",
+      "slice_number": 20,
+      "predictions": {
+        "Epidural": 0.0018265715334564447,
+        "Intraparenchymal": 0.975174605846405,
+        "Intraventricular": 0.13151736557483673,
+        "Subarachnoid": 0.20719899237155914,
+        "Subdural": 0.0851818323135376,
+        "Any Hemorrhage": 0.9922703504562378
+      },
+      "predicted_labels": [
+        "Intraparenchymal",
+        "Any Hemorrhage"
+      ],
+      "confidence": 0.9923,
+      "is_positive_predicted": true,
+      "threshold_applied": 0.5,
+      "ground_truth": {
+        "Epidural": 0,
+        "Intraparenchymal": 1,
+        "Intraventricular": 0,
+        "Subarachnoid": 1,
+        "Subdural": 0,
+        "Any Hemorrhage": 1
+      },
+      "ground_truth_mask_path": "D:\\Assignments\\visoin_Elmolok\\Hemorrhage\\CT_ICH_SELECTED\\Patient_092\\masks\\20_HGE_Seg.jpg"
+    },
+    {
+      "patient_id": "092",
+      "slice_number": 21,
+      "predictions": {
+        "Epidural": 0.0013991432497277856,
+        "Intraparenchymal": 0.9725571870803833,
+        "Intraventricular": 0.04082722216844559,
+        "Subarachnoid": 0.3125247061252594,
+        "Subdural": 0.030997343361377716,
+        "Any Hemorrhage": 0.9916453957557678
+      },
+      "predicted_labels": [
+        "Intraparenchymal",
+        "Any Hemorrhage"
+      ],
+      "confidence": 0.9916,
+      "is_positive_predicted": true,
+      "threshold_applied": 0.5,
+      "ground_truth": {
+        "Epidural": 0,
+        "Intraparenchymal": 1,
+        "Intraventricular": 0,
+        "Subarachnoid": 0,
+        "Subdural": 0,
+        "Any Hemorrhage": 1
+      },
+      "ground_truth_mask_path": "D:\\Assignments\\visoin_Elmolok\\Hemorrhage\\CT_ICH_SELECTED\\Patient_092\\masks\\21_HGE_Seg.jpg"
+    },
+    {
+      "patient_id": "092",
+      "slice_number": 22,
+      "predictions": {
+        "Epidural": 0.0018958605360239744,
+        "Intraparenchymal": 0.9670687913894653,
+        "Intraventricular": 0.2603675425052643,
+        "Subarachnoid": 0.23677481710910797,
+        "Subdural": 0.04949617758393288,
+        "Any Hemorrhage": 0.9936975836753845
+      },
+      "predicted_labels": [
+        "Intraparenchymal",
+        "Any Hemorrhage"
+      ],
+      "confidence": 0.9937,
+      "is_positive_predicted": true,
+      "threshold_applied": 0.5,
+      "ground_truth": {
+        "Epidural": 0,
+        "Intraparenchymal": 1,
+        "Intraventricular": 1,
+        "Subarachnoid": 0,
+        "Subdural": 0,
+        "Any Hemorrhage": 1
+      },
+      "ground_truth_mask_path": "D:\\Assignments\\visoin_Elmolok\\Hemorrhage\\CT_ICH_SELECTED\\Patient_092\\masks\\22_HGE_Seg.jpg"
+    },
+    {
+      "patient_id": "092",
+      "slice_number": 23,
+      "predictions": {
+        "Epidural": 0.000683415390085429,
+        "Intraparenchymal": 0.8475788235664368,
+        "Intraventricular": 0.08037915825843811,
+        "Subarachnoid": 0.04083312675356865,
+        "Subdural": 0.006257674191147089,
+        "Any Hemorrhage": 0.9196027517318726
+      },
+      "predicted_labels": [
+        "Intraparenchymal",
+        "Any Hemorrhage"
+      ],
+      "confidence": 0.9196,
+      "is_positive_predicted": true,
+      "threshold_applied": 0.5,
+      "ground_truth": {
+        "Epidural": 0,
+        "Intraparenchymal": 1,
+        "Intraventricular": 0,
+        "Subarachnoid": 0,
+        "Subdural": 0,
+        "Any Hemorrhage": 1
+      },
+      "ground_truth_mask_path": "D:\\Assignments\\visoin_Elmolok\\Hemorrhage\\CT_ICH_SELECTED\\Patient_092\\masks\\23_HGE_Seg.jpg"
+    },
+    {
+      "patient_id": "092",
+      "slice_number": 24,
+      "predictions": {
+        "Epidural": 0.00047949739382602274,
+        "Intraparenchymal": 0.010934300720691681,
+        "Intraventricular": 0.0003031311498489231,
+        "Subarachnoid": 0.013400185853242874,
+        "Subdural": 0.01462869718670845,
+        "Any Hemorrhage": 0.061415281146764755
+      },
+      "predicted_labels": [],
+      "confidence": 0.0614,
+      "is_positive_predicted": false,
+      "threshold_applied": 0.5,
+      "ground_truth": {
+        "Epidural": 0,
+        "Intraparenchymal": 0,
+        "Intraventricular": 0,
+        "Subarachnoid": 0,
+        "Subdural": 0,
+        "Any Hemorrhage": 0
+      }
+    },
+    {
+      "patient_id": "092",
+      "slice_number": 25,
+      "predictions": {
+        "Epidural": 0.000228271062951535,
+        "Intraparenchymal": 0.002317038830369711,
+        "Intraventricular": 0.0001206006490974687,
+        "Subarachnoid": 0.001942083821631968,
+        "Subdural": 0.004824180621653795,
+        "Any Hemorrhage": 0.014472376555204391
+      },
+      "predicted_labels": [],
+      "confidence": 0.0145,
+      "is_positive_predicted": false,
+      "threshold_applied": 0.5,
+      "ground_truth": {
+        "Epidural": 0,
+        "Intraparenchymal": 0,
+        "Intraventricular": 0,
+        "Subarachnoid": 0,
+        "Subdural": 0,
+        "Any Hemorrhage": 0
+      }
+    },
+    {
+      "patient_id": "092",
+      "slice_number": 26,
+      "predictions": {
+        "Epidural": 0.000492245249915868,
+        "Intraparenchymal": 0.05142774432897568,
+        "Intraventricular": 0.0003614270535763353,
+        "Subarachnoid": 0.00501888245344162,
+        "Subdural": 0.006549948360770941,
+        "Any Hemorrhage": 0.05229528993368149
+      },
+      "predicted_labels": [],
+      "confidence": 0.0523,
+      "is_positive_predicted": false,
+      "threshold_applied": 0.5,
+      "ground_truth": {
+        "Epidural": 0,
+        "Intraparenchymal": 0,
+        "Intraventricular": 0,
+        "Subarachnoid": 0,
+        "Subdural": 0,
+        "Any Hemorrhage": 0
+      }
+    },
+    {
+      "patient_id": "092",
+      "slice_number": 27,
+      "predictions": {
+        "Epidural": 0.0033627571538090706,
+        "Intraparenchymal": 0.9636715054512024,
+        "Intraventricular": 0.004444805905222893,
+        "Subarachnoid": 0.02096806839108467,
+        "Subdural": 0.02672850899398327,
+        "Any Hemorrhage": 0.9767938852310181
+      },
+      "predicted_labels": [
+        "Intraparenchymal",
+        "Any Hemorrhage"
+      ],
+      "confidence": 0.9768,
+      "is_positive_predicted": true,
+      "threshold_applied": 0.5,
+      "ground_truth": {
+        "Epidural": 0,
+        "Intraparenchymal": 1,
+        "Intraventricular": 0,
+        "Subarachnoid": 0,
+        "Subdural": 0,
+        "Any Hemorrhage": 1
+      },
+      "ground_truth_mask_path": "D:\\Assignments\\visoin_Elmolok\\Hemorrhage\\CT_ICH_SELECTED\\Patient_092\\masks\\27_HGE_Seg.jpg"
+    },
+    {
+      "patient_id": "092",
+      "slice_number": 28,
+      "predictions": {
+        "Epidural": 0.003334242384880781,
+        "Intraparenchymal": 0.9788067936897278,
+        "Intraventricular": 0.004292400553822517,
+        "Subarachnoid": 0.04078088700771332,
+        "Subdural": 0.029705213382840157,
+        "Any Hemorrhage": 0.9859878420829773
+      },
+      "predicted_labels": [
+        "Intraparenchymal",
+        "Any Hemorrhage"
+      ],
+      "confidence": 0.986,
+      "is_positive_predicted": true,
+      "threshold_applied": 0.5,
+      "ground_truth": {
+        "Epidural": 0,
+        "Intraparenchymal": 1,
+        "Intraventricular": 0,
+        "Subarachnoid": 0,
+        "Subdural": 0,
+        "Any Hemorrhage": 1
+      },
+      "ground_truth_mask_path": "D:\\Assignments\\visoin_Elmolok\\Hemorrhage\\CT_ICH_SELECTED\\Patient_092\\masks\\28_HGE_Seg.jpg"
+    },
+    {
+      "patient_id": "092",
+      "slice_number": 29,
+      "predictions": {
+        "Epidural": 0.0028146731201559305,
+        "Intraparenchymal": 0.9753586053848267,
+        "Intraventricular": 0.003422902198508382,
+        "Subarachnoid": 0.04836925491690636,
+        "Subdural": 0.028355678543448448,
+        "Any Hemorrhage": 0.9788674116134644
+      },
+      "predicted_labels": [
+        "Intraparenchymal",
+        "Any Hemorrhage"
+      ],
+      "confidence": 0.9789,
+      "is_positive_predicted": true,
+      "threshold_applied": 0.5,
+      "ground_truth": {
+        "Epidural": 0,
+        "Intraparenchymal": 1,
+        "Intraventricular": 0,
+        "Subarachnoid": 0,
+        "Subdural": 0,
+        "Any Hemorrhage": 1
+      },
+      "ground_truth_mask_path": "D:\\Assignments\\visoin_Elmolok\\Hemorrhage\\CT_ICH_SELECTED\\Patient_092\\masks\\29_HGE_Seg.jpg"
+    },
+    {
+      "patient_id": "092",
+      "slice_number": 30,
+      "predictions": {
+        "Epidural": 0.0019124116515740752,
+        "Intraparenchymal": 0.9569147229194641,
+        "Intraventricular": 0.005370789673179388,
+        "Subarachnoid": 0.07765839248895645,
+        "Subdural": 0.010704245418310165,
+        "Any Hemorrhage": 0.9664848446846008
+      },
+      "predicted_labels": [
+        "Intraparenchymal",
+        "Any Hemorrhage"
+      ],
+      "confidence": 0.9665,
+      "is_positive_predicted": true,
+      "threshold_applied": 0.5,
+      "ground_truth": {
+        "Epidural": 0,
+        "Intraparenchymal": 1,
+        "Intraventricular": 0,
+        "Subarachnoid": 0,
+        "Subdural": 0,
+        "Any Hemorrhage": 1
+      },
+      "ground_truth_mask_path": "D:\\Assignments\\visoin_Elmolok\\Hemorrhage\\CT_ICH_SELECTED\\Patient_092\\masks\\30_HGE_Seg.jpg"
+    },
+    {
+      "patient_id": "092",
+      "slice_number": 31,
+      "predictions": {
+        "Epidural": 0.0015305854612961411,
+        "Intraparenchymal": 0.014485814608633518,
+        "Intraventricular": 0.0005044496501795948,
+        "Subarachnoid": 0.014841588214039803,
+        "Subdural": 0.013629808090627193,
+        "Any Hemorrhage": 0.03105059266090393
+      },
+      "predicted_labels": [],
+      "confidence": 0.0311,
+      "is_positive_predicted": false,
+      "threshold_applied": 0.5,
+      "ground_truth": {
+        "Epidural": 0,
+        "Intraparenchymal": 0,
+        "Intraventricular": 0,
+        "Subarachnoid": 0,
+        "Subdural": 0,
+        "Any Hemorrhage": 0
+      }
+    }
+  ]
+}
